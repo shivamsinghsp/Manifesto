@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next"
 import Script from "next/script"
 import localFont from "next/font/local"
-import { Analytics } from "@vercel/analytics/next"
+import { VercelAnalytics } from "@/components/analytics/VercelAnalytics"
 import "./globals.css"
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
@@ -140,7 +140,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </main>
           <Footer />
           <ClientChrome />
-          <Analytics />
+          <VercelAnalytics />
         </ThemeProvider>
       </body>
     </html>

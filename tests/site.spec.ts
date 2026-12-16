@@ -108,6 +108,8 @@ test("reduce-motion toggle persists", async ({ page, isMobile }) => {
 test("mobile menu opens and closes with Escape", async ({ page, isMobile }) => {
   test.skip(!isMobile, "mobile only")
   await page.goto("/")
+  // Wait for MobileNav to hydrate (portal mounts inside useEffect) before clicking.
+  await expect(page.locator("#mobile-menu")).toBeAttached()
   await page.getByRole("button", { name: "Open menu" }).click()
   const dialog = page.getByRole("dialog", { name: "Site menu" })
   await expect(dialog).toBeVisible()
@@ -121,6 +123,7 @@ test("mobile menu covers the viewport, locks scroll and closes on navigation", a
 }) => {
   test.skip(!isMobile, "mobile only")
   await page.goto("/")
+  await expect(page.locator("#mobile-menu")).toBeAttached()
   const open = page.getByRole("button", { name: "Open menu" })
   const dialog = page.getByRole("dialog", { name: "Site menu" })
   const vp = page.viewportSize()!
