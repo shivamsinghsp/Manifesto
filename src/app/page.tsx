@@ -18,6 +18,7 @@ import { Mascot } from "@/components/ui/Mascot"
 import { HeroSteps } from "@/components/sections/HeroSteps"
 import { SkillsSection } from "@/components/sections/SkillsSection"
 import { WorkAssistant } from "@/components/engineering/WorkAssistant"
+import { VisitorCounter } from "@/components/analytics/VisitorCounter"
 import { pageMetadata } from "@/lib/seo"
 
 export const metadata = pageMetadata({ path: "/" })
@@ -305,6 +306,20 @@ export default function Home() {
               functional.
             </p>
             <CtaLink href="/about">Read the manifesto</CtaLink>
+          </div>
+        </div>
+      </section>
+
+      {/* ── 08 Telemetry ── */}
+      <section id="telemetry" aria-labelledby="telemetry-h" className="section-y bg-surface/40">
+        <div className="container-x">
+          <SectionHeading
+            id="telemetry-h"
+            label="08. TELEMETRY"
+            title="Real-time traffic"
+          />
+          <div className="mx-auto max-w-4xl">
+            <VisitorCounter />
           </div>
         </div>
       </section>

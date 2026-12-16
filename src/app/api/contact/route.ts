@@ -26,7 +26,7 @@ export async function POST(request: Request) {
   let raw: unknown
   try {
     const text = await request.text()
-    if (text.length > MAX_BODY_BYTES) {
+    if (Buffer.byteLength(text, "utf8") > MAX_BODY_BYTES) {
       return json({ success: false, error: "Message is too large." }, 413)
     }
     raw = JSON.parse(text)
@@ -71,7 +71,7 @@ export async function POST(request: Request) {
   }
   const { name, company, email, message } = parsed.data
 
-  const apiKey = process.env.RESEND_API_KEY
+  const apiKey = process.env.RESEND_API_KEY?.trim()
   if (!apiKey) {
     console.warn("[contact] RESEND_API_KEY is not configured; message not sent.")
     return json(
@@ -83,8 +83,10 @@ export async function POST(request: Request) {
     )
   }
 
-  const to = process.env.CONTACT_TO_EMAIL || process.env.CONTACT_EMAIL || site.email
-  const from = process.env.CONTACT_FROM_EMAIL || "Portfolio Contact <onboarding@resend.dev>"
+  const to =
+    process.env.CONTACT_TO_EMAIL?.trim() || process.env.CONTACT_EMAIL?.trim() || site.email
+  const from =
+    process.env.CONTACT_FROM_EMAIL?.trim() || "Portfolio Contact <onboarding@resend.dev>"
 
   const text = [
     `Name: ${name}`,
@@ -97,6 +99,7 @@ export async function POST(request: Request) {
     .filter((l) => l !== null)
     .join("\n")
 
+  let timer: ReturnType<typeof setTimeout> | undefined
   try {
     const resend = new Resend(apiKey)
     const result = await Promise.race([
@@ -107,13 +110,13 @@ export async function POST(request: Request) {
         subject: `Portfolio inquiry from ${name}${company ? ` (${company})` : ""}`.slice(0, 200),
         text,
       }),
-      new Promise<never>((_, reject) =>
-        setTimeout(() => reject(new Error("timeout")), SEND_TIMEOUT_MS)
-      ),
+      new Promise<never>((_, reject) => {
+        timer = setTimeout(() => reject(new Error("timeout")), SEND_TIMEOUT_MS)
+      }),
     ])
 
     if (result.error) {
-      console.error("[contact] Resend error:", result.error.name)
+      console.error("[contact] Resend error:", result.error.name, result.error.message)
       return json(
         { success: false, error: `Delivery failed. Please email ${site.email} directly.` },
         502
@@ -126,6 +129,8 @@ export async function POST(request: Request) {
       { success: false, error: `Delivery failed. Please email ${site.email} directly.` },
       502
     )
+  } finally {
+    if (timer) clearTimeout(timer)
   }
 }
 

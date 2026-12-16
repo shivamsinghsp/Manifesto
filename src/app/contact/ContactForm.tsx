@@ -69,6 +69,7 @@ export function ContactForm() {
     setMessage("")
     const controller = new AbortController()
     const timeout = setTimeout(() => controller.abort(), 15000)
+    let shouldFocusStatus = true
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
@@ -87,9 +88,10 @@ export function ContactForm() {
         setData(EMPTY)
         setErrors({})
       } else {
-        if (body.fieldErrors) {
+        if (body.fieldErrors && Object.keys(body.fieldErrors).length > 0) {
           setErrors(body.fieldErrors)
           focusFirstError(body.fieldErrors)
+          shouldFocusStatus = false
         }
         setStatus("error")
         setMessage(body.error || `Something went wrong. Please email ${site.email} directly.`)
@@ -103,7 +105,9 @@ export function ContactForm() {
       )
     } finally {
       clearTimeout(timeout)
-      requestAnimationFrame(() => statusRef.current?.focus())
+      if (shouldFocusStatus) {
+        requestAnimationFrame(() => statusRef.current?.focus())
+      }
     }
   }
 

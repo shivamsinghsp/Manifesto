@@ -3,6 +3,7 @@ import { NAV_LINKS, site } from "@/content/site"
 import { EmailLink } from "@/components/ui/EmailLink"
 import { IntroPosterButton } from "@/components/ui/IntroPosterButton"
 import { FooterSandbox } from "@/components/footer/FooterSandbox"
+import { VisitorStatsCompact } from "@/components/analytics/VisitorStatsCompact"
 import { skillGroups } from "@/content/skills"
 
 const stack = skillGroups.flatMap((g) => g.items)
@@ -108,6 +109,7 @@ export function Footer() {
             Built with Next.js, React Three Fiber, GSAP & Tailwind CSS. Designed with systems
             thinking.
           </p>
+          <VisitorStatsCompact />
         </div>
 
         <div className="col-span-full mt-8 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 md:flex-row">
