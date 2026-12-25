@@ -9,6 +9,7 @@ import { capabilities } from "@/content/capabilities"
 import { heroState, useHeroStep } from "@/lib/hero-store"
 import { dprFor, type PerfTier } from "@/lib/device"
 import { useScenePalette } from "./palette"
+import { WebGLContextMonitor } from "./WebGLContextMonitor"
 
 /**
  * "Digital innovation engine" — the hero centrepiece.
@@ -357,10 +358,14 @@ export default function EngineScene({
   tier,
   reduced,
   active,
+  onContextLost,
+  onContextRestored,
 }: {
   tier: PerfTier
   reduced: boolean
   active: boolean
+  onContextLost?: () => void
+  onContextRestored?: () => void
 }) {
   const [dpr, setDpr] = useState<[number, number]>(() => dprFor(tier))
   const [hovered, setHovered] = useState<number | null>(null)
@@ -377,6 +382,9 @@ export default function EngineScene({
         style={{ touchAction: "pan-y" }}
       >
         <PerformanceMonitor onDecline={() => setDpr([1, 1])} />
+        {onContextLost && (
+          <WebGLContextMonitor onLost={onContextLost} onRestored={onContextRestored} />
+        )}
         <Engine
           tier={tier}
           reduced={reduced}

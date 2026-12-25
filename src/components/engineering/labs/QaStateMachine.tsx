@@ -62,12 +62,7 @@ export function QaStateMachine() {
             >
               {s}
             </span>
-            {i < 2 && (
-              <span aria-hidden="true" className="text-text-tertiary">
-                →
-              </span>
-            )}
-            {i === 2 && (
+            {i < 3 && (
               <span aria-hidden="true" className="text-text-tertiary">
                 →
               </span>

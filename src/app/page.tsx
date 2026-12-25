@@ -57,7 +57,7 @@ export default function Home() {
                     ·
                   </span>
                   <span>{site.jobTitle}, full-stack</span>
-                  <SayHiChip className="ml-1 inline-flex min-h-[32px] items-center gap-1.5 rounded-full border border-dashed border-border px-3 normal-case tracking-normal text-text-secondary transition-colors hover:border-accent hover:text-accent-text" />
+                  <SayHiChip className="ml-1 inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-dashed border-border px-3 normal-case tracking-normal text-text-secondary transition-colors hover:border-accent hover:text-accent-text" />
                 </li>
               </ul>
               <div className="mb-6 h-5 w-full overflow-hidden">
@@ -313,11 +313,7 @@ export default function Home() {
       {/* ── 08 Telemetry ── */}
       <section id="telemetry" aria-labelledby="telemetry-h" className="section-y bg-surface/40">
         <div className="container-x">
-          <SectionHeading
-            id="telemetry-h"
-            label="08. TELEMETRY"
-            title="Real-time traffic"
-          />
+          <SectionHeading id="telemetry-h" label="08. TELEMETRY" title="Real-time traffic" />
           <div className="mx-auto max-w-4xl">
             <VisitorCounter />
           </div>

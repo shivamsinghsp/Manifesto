@@ -27,10 +27,7 @@ export interface AnalyticsData {
 }
 
 export type AnalyticsErrorCode =
-  | "MISSING_CREDENTIALS"
-  | "UPSTREAM_ERROR"
-  | "NETWORK_ERROR"
-  | "INVALID_RESPONSE"
+  "MISSING_CREDENTIALS" | "UPSTREAM_ERROR" | "NETWORK_ERROR" | "INVALID_RESPONSE"
 
 export interface AnalyticsResult {
   ok: boolean
@@ -41,7 +38,7 @@ export interface AnalyticsResult {
   cached?: boolean
 }
 
-let inMemoryStaleCache: AnalyticsData | null = null
+const inMemoryStaleCache = new Map<number, AnalyticsData>()
 
 export function getAnalyticsCredentials() {
   const token = process.env.VERCEL_API_TOKEN || process.env.VERCEL_TOKEN
@@ -100,12 +97,13 @@ export async function getWebAnalyticsStats(days = 30): Promise<AnalyticsResult> 
       next: { revalidate: 300 },
     })
 
+    const stale = inMemoryStaleCache.get(days)
     if (!res.ok) {
-      if (inMemoryStaleCache) {
+      if (stale) {
         return {
           ok: true,
           configured: true,
-          data: inMemoryStaleCache,
+          data: stale,
           cached: true,
         }
       }
@@ -135,7 +133,7 @@ export async function getWebAnalyticsStats(days = 30): Promise<AnalyticsResult> 
       source: "vercel-web-analytics",
     }
 
-    inMemoryStaleCache = data
+    inMemoryStaleCache.set(days, data)
 
     return {
       ok: true,
@@ -143,11 +141,12 @@ export async function getWebAnalyticsStats(days = 30): Promise<AnalyticsResult> 
       data,
     }
   } catch (err) {
-    if (inMemoryStaleCache) {
+    const stale = inMemoryStaleCache.get(days)
+    if (stale) {
       return {
         ok: true,
         configured: true,
-        data: inMemoryStaleCache,
+        data: stale,
         cached: true,
       }
     }
@@ -168,11 +167,11 @@ export async function getWebAnalyticsStats(days = 30): Promise<AnalyticsResult> 
 
 /** Reset in-memory cache for tests */
 export function __resetAnalyticsCache() {
-  inMemoryStaleCache = null
+  inMemoryStaleCache.clear()
 }
 
 /** Pre-populate in-memory cache for tests */
-export function __setAnalyticsCache(data: AnalyticsData | null) {
-  inMemoryStaleCache = data
+export function __setAnalyticsCache(data: AnalyticsData | null, days = 30) {
+  if (data) inMemoryStaleCache.set(days, data)
+  else inMemoryStaleCache.delete(days)
 }
-

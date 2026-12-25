@@ -165,7 +165,7 @@ export function ContactForm() {
                 <button
                   type="button"
                   onClick={copyEmail}
-                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-border bg-chip px-3 font-mono text-xs text-text-secondary transition-colors hover:border-accent/40 hover:text-text"
+                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-md border border-border bg-chip px-3 font-mono text-xs text-text-secondary transition-colors hover:border-accent/40 hover:text-text"
                 >
                   {copied ? (
                     <Check className="h-3.5 w-3.5 text-success" aria-hidden="true" />

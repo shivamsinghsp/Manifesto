@@ -304,6 +304,7 @@ test("command palette opens with the keyboard and answers questions", async ({
 }) => {
   test.skip(isMobile, "keyboard shortcut")
   await page.goto("/", { waitUntil: "networkidle" })
+  await expect(page.locator("#mobile-menu")).toBeAttached()
   await page.keyboard.press("Control+k")
   const input = page.getByPlaceholder(/Search pages and projects/)
   await expect(input).toBeVisible()

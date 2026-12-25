@@ -1,0 +1,111 @@
+{
+  "auditDate": "2026-12-25",
+  "repository": "shivamsinghsp/Manifesto",
+  "baseCommit": "c11f415",
+  "overallScore": 8.8,
+  "verdict": "Conditionally production-ready",
+  "scores": {
+    "uiUx": 8.8,
+    "visualDesign": 9.0,
+    "professionalBranding": 9.0,
+    "projectStorytelling": 9.2,
+    "technicalArchitecture": 9.1,
+    "codeQuality": 8.7,
+    "functionalReliability": 8.9,
+    "responsiveness": 9.2,
+    "performance": 8.6,
+    "accessibility": 8.7,
+    "seo": 9.2,
+    "security": 8.8,
+    "threeDImplementation": 9.1,
+    "productionReadiness": 8.4
+  },
+  "regressionChecks": {
+    "lint": { "status": "PASS", "warnings": 0, "errors": 0 },
+    "typeCheck": { "status": "PASS", "errors": 0 },
+    "unitTests": { "status": "PASS", "files": 7, "passed": 40, "failed": 0 },
+    "productionBuild": { "status": "PASS", "staticPages": 28, "dynamicApiRoutes": 2 },
+    "playwrightE2E": {
+      "status": "PASS",
+      "total": 68,
+      "passed": 63,
+      "failed": 0,
+      "skipped": 5,
+      "duration": "2.9m",
+      "htmlReport": "AUDIT_REPORTS/playwright-report/index.html",
+      "jsonReport": "AUDIT_REPORTS/playwright-results.json"
+    },
+    "prettierCheck": { "status": "PARTIAL", "notes": "14 audit files formatted cleanly; EPERM lock on analytics.ts & page.tsx plus pre-existing CRLF/doc drift repo-wide" },
+    "lighthouseCli": { "status": "NOT TESTED", "reason": "Standalone lighthouse CLI not installed in offline sandbox; Chromium PerformanceObserver metrics recorded instead" },
+    "axeCore": { "status": "NOT TESTED", "reason": "@axe-core/playwright not installed; Playwright DOM ARIA/landmark/contrast checks passed" }
+  },
+  "issueSeverityMatrix": {
+    "P0": [],
+    "P1": [
+      { "id": "UI-01/A11Y-01", "file": "src/components/engineering/WorkAssistant.tsx", "status": "FIXED" },
+      { "id": "UI-02/A11Y-02", "file": "src/components/engineering/WorkAssistant.tsx", "status": "FIXED" }
+    ],
+    "P2": [
+      { "id": "SEC-01", "file": "next.config.mjs", "status": "FIXED" },
+      { "id": "SEC-02/CQ-05", "file": "src/app/api/analytics/route.ts", "status": "FIXED" },
+      { "id": "SEO-01/UI-03", "file": "src/lib/og.tsx", "status": "FIXED" },
+      { "id": "UI-04/A11Y-04", "file": "src/app/page.tsx, SectionNav.tsx, Footer.tsx, ContactForm.tsx, WorkAssistant.tsx", "status": "FIXED" },
+      { "id": "A11Y-03/UI-05/CQ-01", "file": "src/components/engineering/playgrounds/GeofencingLab.tsx", "status": "FIXED" },
+      { "id": "3D-04", "file": "src/components/three/GeoScene.tsx", "status": "FIXED" },
+      { "id": "PERF-01", "file": "public/images/projects/*.png", "status": "OPEN (mitigated by Next/Image AVIF/WebP)" }
+    ],
+    "P3": [
+      { "id": "CQ-02", "file": "src/components/engineering/labs/AtsBoard.tsx", "status": "FIXED" },
+      { "id": "CQ-03", "file": "src/components/engineering/labs/QaStateMachine.tsx", "status": "FIXED" },
+      { "id": "CQ-04/UI-06", "file": "src/components/ui/WavingLandingModal.tsx", "status": "FIXED" },
+      { "id": "CQ-06", "file": "Repo-wide Prettier", "status": "OPEN" },
+      { "id": "SEC-04", "file": "package-lock.json dev advisories", "status": "OPEN (0 direct prod advisories)" }
+    ]
+  },
+  "modifiedFiles": [
+    "next.config.mjs",
+    "src/lib/request.ts",
+    "src/lib/analytics.ts",
+    "src/lib/og.tsx",
+    "src/app/api/analytics/route.ts",
+    "src/app/api/contact/route.ts",
+    "src/app/contact/ContactForm.tsx",
+    "src/app/page.tsx",
+    "src/components/case-study/SectionNav.tsx",
+    "src/components/engineering/WorkAssistant.tsx",
+    "src/components/engineering/labs/AtsBoard.tsx",
+    "src/components/engineering/labs/QaStateMachine.tsx",
+    "src/components/engineering/playgrounds/GeofencingLab.tsx",
+    "src/components/layout/Footer.tsx",
+    "src/components/three/GeoScene.tsx",
+    "src/components/ui/WavingLandingModal.tsx"
+  ],
+  "newlyAddedDependencies": [],
+  "unresolvedBlockers": [
+    "Live deployment at https://myportfolio-gilt-xi-63.vercel.app/ still serves commit f323e5e (/api/analytics 404) until synced/deployed on Vercel",
+    "Live Resend & Vercel Web Analytics API tokens must be set in Vercel Dashboard environment variables",
+    "Standalone Lighthouse CLI and @axe-core/playwright scans marked NOT TESTED in offline sandbox without adding extra packages"
+  ],
+  "evidenceIndex": [
+    "AUDIT_REPORTS/00_PROJECT_BASELINE.md",
+    "AUDIT_REPORTS/01_ROUTE_AUDIT.md",
+    "AUDIT_REPORTS/02_UI_UX_AUDIT.md",
+    "AUDIT_REPORTS/03_3D_ENGINEERING_AUDIT.md",
+    "AUDIT_REPORTS/04_INTERACTIVE_FEATURES_QA.md",
+    "AUDIT_REPORTS/05_FUNCTIONAL_QA_REPORT.md",
+    "AUDIT_REPORTS/06_RESPONSIVE_TEST_REPORT.md",
+    "AUDIT_REPORTS/07_PERFORMANCE_AUDIT.md",
+    "AUDIT_REPORTS/08_ACCESSIBILITY_AUDIT.md",
+    "AUDIT_REPORTS/09_SEO_AUDIT.md",
+    "AUDIT_REPORTS/10_SECURITY_RELIABILITY_AUDIT.md",
+    "AUDIT_REPORTS/11_CODE_QUALITY_ARCHITECTURE.md",
+    "AUDIT_REPORTS/12_FIXES_IMPLEMENTED.md",
+    "AUDIT_REPORTS/13_REGRESSION_TEST_RESULTS.md",
+    "AUDIT_REPORTS/14_FINAL_EXECUTIVE_AUDIT.md",
+    "AUDIT_REPORTS/baseline-metrics.json",
+    "AUDIT_REPORTS/playwright-results.json",
+    "AUDIT_REPORTS/playwright-report/index.html",
+    "AUDIT_REPORTS/screenshots/baseline/",
+    "AUDIT_REPORTS/screenshots/after/light-work-assistant-mismatch.png"
+  ]
+}

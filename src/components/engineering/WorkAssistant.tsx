@@ -46,7 +46,7 @@ export function WorkAssistant() {
       <div className="mb-6">
         <div className="mb-2 flex items-center gap-2">
           <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-accent"></span>
-          <h3 className="font-mono text-xs font-medium uppercase tracking-widest text-accent-hover">
+          <h3 className="font-mono text-xs font-medium uppercase tracking-widest text-accent-text">
             Ask Shivam&apos;s work
           </h3>
         </div>
@@ -63,13 +63,13 @@ export function WorkAssistant() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Ask about projects, technologies, or architecture..."
-          className="w-full rounded-xl border border-border bg-chip px-4 py-3.5 pr-28 font-mono text-sm text-text transition-all placeholder:text-text-tertiary focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+          className="min-h-[52px] w-full rounded-xl border border-border bg-chip px-4 py-3.5 pr-28 font-mono text-sm text-text transition-all placeholder:text-text-tertiary focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           aria-label="Ask about Shivam's work"
         />
         <button
           type="submit"
           disabled={!query.trim()}
-          className="absolute bottom-2 right-2 top-2 rounded-lg bg-accent px-4 font-mono text-xs font-bold uppercase tracking-wider text-bg shadow-md transition-all hover:bg-accent/10 disabled:cursor-not-allowed disabled:opacity-40"
+          className="absolute bottom-1.5 right-1.5 top-1.5 min-h-[40px] rounded-lg bg-cta-bg px-4 font-mono text-xs font-medium uppercase tracking-wider text-cta-text shadow-sm transition-colors hover:bg-cta-hover focus-visible:outline-accent-text active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-55"
         >
           SEARCH
         </button>
@@ -85,8 +85,9 @@ export function WorkAssistant() {
               {SUGGESTIONS.map((suggestion, i) => (
                 <button
                   key={i}
+                  type="button"
                   onClick={() => handleSuggestionClick(suggestion)}
-                  className="rounded-full border border-border bg-chip px-3.5 py-2 font-mono text-xs text-text-secondary transition-all hover:border-accent hover:bg-accent/10 hover:text-accent-text"
+                  className="inline-flex min-h-[40px] items-center rounded-full border border-border bg-chip px-3.5 py-2 text-left font-mono text-xs text-text-secondary transition-all hover:border-accent hover:bg-accent/10 hover:text-accent-text active:scale-[0.98]"
                 >
                   {suggestion}
                 </button>
@@ -103,8 +104,9 @@ export function WorkAssistant() {
                 VERIFIED ANSWER
               </h4>
               <button
+                type="button"
                 onClick={handleReset}
-                className="font-mono text-xs text-accent-text transition-colors hover:text-text"
+                className="inline-flex min-h-[40px] items-center font-mono text-xs text-accent-text transition-colors hover:text-text"
               >
                 [ CLEAR SEARCH ]
               </button>
@@ -132,7 +134,7 @@ export function WorkAssistant() {
                         </div>
                         <NextLink
                           href={`/work/${result.projectSlug}`}
-                          className="inline-flex items-center gap-1.5 font-mono text-xs text-accent-text transition-colors hover:text-text"
+                          className="inline-flex min-h-[40px] items-center gap-1.5 font-mono text-xs text-accent-text transition-colors hover:text-text"
                         >
                           VIEW CASE STUDY ↗
                         </NextLink>
@@ -142,7 +144,7 @@ export function WorkAssistant() {
                 ))}
 
                 {results.length > 2 && (
-                  <p className="text-mono text-xs text-text-tertiary">
+                  <p className="font-mono text-xs text-text-tertiary">
                     + {results.length - 2} other potential matches found.
                   </p>
                 )}
@@ -159,7 +161,7 @@ export function WorkAssistant() {
                   No direct case study match found for &ldquo;
                   <span className="font-mono text-accent-text">{query}</span>&rdquo;. Shivam&apos;s
                   verified production stack is heavily specialized in{" "}
-                  <strong className="text-white">
+                  <strong className="font-semibold text-text">
                     TypeScript, Next.js, React, Node.js, and MongoDB
                   </strong>{" "}
                   for full-stack engineering and enterprise platforms.
@@ -168,42 +170,23 @@ export function WorkAssistant() {
                   EXPLORE VERIFIED TOPICS:
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  <button
-                    onClick={() => handleSuggestionClick("TypeScript")}
-                    className="rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text"
-                  >
-                    &quot;TypeScript&quot;
-                  </button>
-                  <button
-                    onClick={() => handleSuggestionClick("Next.js")}
-                    className="rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text"
-                  >
-                    &quot;Next.js&quot;
-                  </button>
-                  <button
-                    onClick={() => handleSuggestionClick("MongoDB")}
-                    className="rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text"
-                  >
-                    &quot;MongoDB&quot;
-                  </button>
-                  <button
-                    onClick={() => handleSuggestionClick("Automation")}
-                    className="rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text"
-                  >
-                    &quot;Automation&quot;
-                  </button>
-                  <button
-                    onClick={() => handleSuggestionClick("Geofencing")}
-                    className="rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text"
-                  >
-                    &quot;Geofencing&quot;
-                  </button>
-                  <button
-                    onClick={() => handleSuggestionClick("Experience")}
-                    className="rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text"
-                  >
-                    &quot;Experience&quot;
-                  </button>
+                  {[
+                    "TypeScript",
+                    "Next.js",
+                    "MongoDB",
+                    "Automation",
+                    "Geofencing",
+                    "Experience",
+                  ].map((topic) => (
+                    <button
+                      key={topic}
+                      type="button"
+                      onClick={() => handleSuggestionClick(topic)}
+                      className="inline-flex min-h-[40px] items-center rounded-full border border-border bg-chip px-3.5 py-1.5 font-mono text-xs text-text-secondary transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent-text active:scale-[0.98]"
+                    >
+                      &quot;{topic}&quot;
+                    </button>
+                  ))}
                 </div>
               </div>
             )}

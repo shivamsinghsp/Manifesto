@@ -25,7 +25,7 @@ export function renderOgImage({
         padding: "64px 72px",
         background: "#0E0E0D",
         backgroundImage:
-          "radial-gradient(ellipse 80% 60% at 20% 0%, rgba(0,184,212,0.22), transparent 70%), linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px)",
+          "radial-gradient(ellipse 80% 60% at 20% 0%, rgba(255,94,31,0.18), transparent 70%), linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px)",
         backgroundSize: "100% 100%, 60px 60px, 60px 60px",
         color: "#F1F3F7",
         fontFamily: "sans-serif",
@@ -86,7 +86,7 @@ export function renderOgImage({
                 {s}
               </div>
               {i < steps.length - 1 && (
-                <div style={{ width: 18, height: 1, background: "rgba(0,229,255,0.5)" }} />
+                <div style={{ width: 18, height: 1, background: "rgba(255,94,31,0.45)" }} />
               )}
             </div>
           ))}

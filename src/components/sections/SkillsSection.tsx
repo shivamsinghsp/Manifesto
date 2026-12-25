@@ -1,7 +1,7 @@
 "use client"
 
 import dynamic from "next/dynamic"
-import { useEffect, useState } from "react"
+import { useCallback, useEffect, useState } from "react"
 import { useTheme } from "next-themes"
 import { skillGroups, tooling, type SkillGroup } from "@/content/skills"
 import { useCanvasGovernor } from "@/components/three/useCanvasGovernor"
@@ -22,6 +22,9 @@ export function SkillsSection() {
   const { resolvedTheme } = useTheme()
   const dark = resolvedTheme !== "light"
   const [tier, setTier] = useState<PerfTier>("mid")
+  const [sceneUnavailable, setSceneUnavailable] = useState(false)
+  const handleUnavailable = useCallback(() => setSceneUnavailable(true), [])
+  const handleRestored = useCallback(() => setSceneUnavailable(false), [])
   useEffect(() => setTier(getPerfTier()), [])
 
   return (
@@ -34,17 +37,19 @@ export function SkillsSection() {
         <div className="absolute inset-[12%] rounded-full border border-dashed border-border-muted" />
         <div className="absolute inset-[30%] rounded-full border border-border-muted" />
         {mount === "ready" && (
-          <CanvasErrorBoundary fallback={null}>
+          <CanvasErrorBoundary fallback={null} onError={handleUnavailable}>
             <SkillsScene
               selected={selected}
               reduced={reduced}
-              active={active}
+              active={active && !sceneUnavailable}
               tier={tier}
               dark={dark}
+              onContextLost={handleUnavailable}
+              onContextRestored={handleRestored}
             />
           </CanvasErrorBoundary>
         )}
-        {mount === "ready" && (
+        {mount === "ready" && !sceneUnavailable && (
           <p className="pointer-events-none absolute bottom-2 left-1/2 -translate-x-1/2 font-mono text-[11px] tracking-widest text-text-tertiary">
             DRAG TO ROTATE
           </p>
