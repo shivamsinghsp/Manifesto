@@ -39,7 +39,7 @@ export function CareerLog({
               <div className="flex gap-4">
                 <span
                   aria-hidden="true"
-                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-subtle border border-border bg-surface-alt font-mono text-[10px] font-medium tracking-wider text-text"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-subtle border border-border bg-surface-alt font-mono text-[11px] font-medium tracking-wider text-text"
                 >
                   {e.organization.monogram}
                 </span>
@@ -66,7 +66,7 @@ export function CareerLog({
                     </p>
                   )}
                   {e.phases && e.phases.length > 0 && (
-                    <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[11px] text-text-tertiary">
+                    <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-text-tertiary">
                       {e.phases.map((ph) => (
                         <li key={ph.label}>
                           {ph.label}: {periodLabel(ph.period)}
@@ -90,11 +90,11 @@ export function CareerLog({
                                 <span className="text-body-small font-medium text-text group-hover:text-accent-text">
                                   {project?.title ?? pr.slug}
                                 </span>
-                                <span className="block font-mono text-[11px] text-text-tertiary">
+                                <span className="block font-mono text-xs text-text-tertiary">
                                   {pr.role}
                                 </span>
                               </span>
-                              <span className="flex items-center gap-2 font-mono text-[11px] text-text-secondary">
+                              <span className="flex items-center gap-2 font-mono text-xs text-text-secondary">
                                 {periodLabel(pr.period)}
                                 <ArrowUpRight
                                   aria-hidden="true"
@@ -113,7 +113,7 @@ export function CareerLog({
                       {e.tags.slice(0, compact ? 5 : undefined).map((t) => (
                         <li
                           key={t}
-                          className="rounded-full border border-border bg-chip px-2.5 py-0.5 font-mono text-[11px] text-chip-text"
+                          className="rounded-full border border-border bg-chip px-2.5 py-0.5 font-mono text-xs text-chip-text"
                         >
                           {t}
                         </li>

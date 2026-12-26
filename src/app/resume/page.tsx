@@ -25,7 +25,7 @@ function Section({
     <section id={id} aria-labelledby={`${id}-h`} className="resume-section scroll-mt-28">
       <h2
         id={`${id}-h`}
-        className="mb-3 border-b border-border pb-1.5 font-mono text-xs font-medium uppercase tracking-[0.14em] text-accent-text"
+        className="mb-3 border-b border-border pb-1.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-accent-text"
       >
         {title}
       </h2>
@@ -39,14 +39,14 @@ function Item({ item, level = 4 }: { item: ResumeItem; level?: 3 | 4 }) {
   return (
     <div className="resume-item">
       {item.heading && (
-        <H className="text-[0.95rem] font-medium text-text">
+        <H className="text-[0.95rem] font-semibold text-text">
           {item.heading}
           {item.meta && <span className="font-normal text-text-secondary"> · {item.meta}</span>}
         </H>
       )}
-      <ul className="mt-1 list-disc space-y-1 pl-5 marker:text-text-tertiary">
+      <ul className="mt-1.5 list-disc space-y-1.5 pl-5 marker:text-text-tertiary">
         {item.bullets.map((b) => (
-          <li key={b} className="text-[0.92rem] leading-relaxed text-text-secondary">
+          <li key={b} className="text-sm leading-relaxed text-text-secondary">
             {b}
           </li>
         ))}
@@ -92,23 +92,40 @@ export default function ResumePage() {
 
       <article className="resume-doc rounded-card border border-border bg-surface p-6 shadow-md sm:p-10">
         <header className="mb-6 border-b border-border pb-5">
-          <h1 className="font-display text-[clamp(2rem,1.6rem+1.6vw,2.75rem)] leading-tight text-text">
+          <h1 className="font-display text-[clamp(2rem,1.55rem+1.6vw,2.75rem)] font-semibold leading-tight tracking-[-0.03em] text-text">
             {r.name}
           </h1>
-          <p className="mt-1 text-text-secondary">{r.headline}</p>
-          <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs text-text-secondary">
+          <p className="mt-1.5 text-base text-text-secondary">{r.headline}</p>
+          <p className="mt-3 flex flex-col gap-1 font-mono text-xs text-text-secondary sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2.5 sm:gap-y-1.5">
             <span>{r.contact.location}</span>
-            <a href={`mailto:${r.contact.email}`} className="hover:text-accent-text">
+            <span aria-hidden="true" className="hidden text-text-tertiary sm:inline">
+              ·
+            </span>
+            <a href={`mailto:${r.contact.email}`} className="break-all hover:text-accent-text">
               {r.contact.email}
             </a>
-            <span className="hidden print:inline">{r.contact.phone}</span>
-            <a href={`https://${r.contact.website}`} className="hover:text-accent-text">
+            <span className="hidden print:inline">
+              <span aria-hidden="true" className="mr-2.5 text-text-tertiary">
+                ·
+              </span>
+              {r.contact.phone}
+            </span>
+            <span aria-hidden="true" className="hidden text-text-tertiary sm:inline">
+              ·
+            </span>
+            <a href={`https://${r.contact.website}`} className="break-all hover:text-accent-text">
               {r.contact.website}
             </a>
+            <span aria-hidden="true" className="hidden text-text-tertiary sm:inline">
+              ·
+            </span>
             <a href={`https://${r.contact.github}`} className="hover:text-accent-text">
               {r.contact.github}
             </a>
-            <a href={`https://${r.contact.linkedin}`} className="hover:text-accent-text">
+            <span aria-hidden="true" className="hidden text-text-tertiary sm:inline">
+              ·
+            </span>
+            <a href={`https://${r.contact.linkedin}`} className="break-all hover:text-accent-text">
               {r.contact.linkedin}
             </a>
           </p>
@@ -116,7 +133,7 @@ export default function ResumePage() {
 
         <div className="space-y-6">
           <Section id="summary" title="Summary">
-            <p className="text-[0.95rem] leading-relaxed text-text-secondary">{r.summary}</p>
+            <p className="text-body-small leading-relaxed text-text-secondary">{r.summary}</p>
           </Section>
 
           <Section id="experience" title="Experience">
@@ -135,7 +152,7 @@ export default function ResumePage() {
                       {periodLabel(role.engagement.period)}
                     </p>
                   </div>
-                  <p className="font-mono text-[11px] text-text-tertiary">
+                  <p className="font-mono text-xs text-text-tertiary">
                     {[role.subtitle, role.location].filter(Boolean).join(" · ")}
                   </p>
                   <div className="mt-2 space-y-2.5">
@@ -155,10 +172,10 @@ export default function ResumePage() {
           </Section>
 
           <Section id="skills" title="Skills">
-            <dl className="grid gap-1 text-[0.92rem]">
+            <dl className="grid gap-2 text-sm">
               {r.skills.map((s) => (
-                <div key={s.label} className="grid grid-cols-[7.5rem_1fr] gap-2">
-                  <dt className="font-medium text-text">{s.label}</dt>
+                <div key={s.label} className="grid grid-cols-1 gap-0.5 sm:grid-cols-[8.5rem_1fr] sm:gap-2">
+                  <dt className="font-semibold text-text">{s.label}</dt>
                   <dd className="text-text-secondary">{s.items.join(", ")}</dd>
                 </div>
               ))}
@@ -189,7 +206,7 @@ export default function ResumePage() {
           </Section>
         </div>
 
-        <p className="resume-note mt-8 flex items-center gap-2 font-mono text-[11px] text-text-tertiary">
+        <p className="resume-note mt-8 flex items-center gap-2 font-mono text-xs text-text-tertiary">
           <FileText className="h-3.5 w-3.5" aria-hidden="true" />
           The PDF is generated from this page, so both always match.
         </p>

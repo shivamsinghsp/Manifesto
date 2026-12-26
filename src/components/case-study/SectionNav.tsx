@@ -42,7 +42,7 @@ export function SectionNav({ sections }: { sections: NavSection[] }) {
     if (!el) return
     e.preventDefault()
     const lenis = getLenis()
-    if (lenis) lenis.scrollTo(el, { offset: -120 })
+    if (lenis) lenis.scrollTo(el, { offset: -136 })
     else el.scrollIntoView({ behavior: isMotionReduced() ? "auto" : "smooth" })
     history.replaceState(null, "", `#${id}`)
     el.querySelector<HTMLElement>("h2")?.focus({ preventScroll: true })
@@ -70,9 +70,9 @@ export function SectionNav({ sections }: { sections: NavSection[] }) {
               onClick={go(s.id)}
               aria-current={s.on ? "location" : undefined}
               className={cn(
-                "inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full border px-3 font-mono text-[11px] uppercase tracking-wider transition-colors",
+                "inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full border px-3 font-mono text-xs uppercase tracking-wider transition-colors",
                 s.on
-                  ? "border-accent/50 bg-accent/10 text-accent-hover"
+                  ? "border-accent/50 bg-accent/10 text-accent-text"
                   : "border-border text-text-secondary"
               )}
             >
@@ -96,9 +96,9 @@ export function SectionNav({ sections }: { sections: NavSection[] }) {
                 onClick={go(s.id)}
                 aria-current={s.on ? "location" : undefined}
                 className={cn(
-                  "group -ml-px flex min-h-[32px] max-w-[11rem] items-center gap-2 border-l py-1 pl-3 font-mono text-[11px] uppercase tracking-wider transition-colors",
+                  "group -ml-px flex min-h-[32px] max-w-[11rem] items-center gap-2 border-l py-1 pl-3 font-mono text-xs uppercase tracking-wider transition-colors",
                   s.on
-                    ? "border-accent-hover text-accent-hover"
+                    ? "border-accent-text text-accent-text"
                     : "border-transparent text-text-tertiary hover:text-text-secondary"
                 )}
               >

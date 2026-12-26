@@ -13,7 +13,7 @@ export function Outcomes({ items }: { items: ProjectOutcome[] }) {
           <span className="text-mono-label absolute left-4 top-4 text-text-tertiary">
             {String(i + 1).padStart(2, "0")}
           </span>
-          <p className="mt-5 font-display text-[clamp(2rem,1.6rem+1.6vw,3rem)] leading-none text-text">
+          <p className="mt-6 font-display text-[clamp(2rem,1.5rem+1.7vw,3rem)] font-semibold leading-none tracking-[-0.03em] tabular-nums text-text">
             {/^\d+$/.test(o.value) ? <CountUp value={Number(o.value)} /> : o.value}
           </p>
           <p className="text-body-small mt-3 text-text-secondary">{o.label}</p>

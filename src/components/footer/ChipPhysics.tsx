@@ -1,7 +1,7 @@
 "use client"
 
 import Matter from "matter-js"
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import type { PerfTier } from "@/lib/device"
 
 /**
@@ -12,7 +12,7 @@ export default function ChipPhysics({ chips, tier }: { chips: string[]; tier: Pe
   const box = useRef<HTMLDivElement>(null)
   const chipEls = useRef<(HTMLSpanElement | null)[]>([])
   const [drop, setDrop] = useState(0)
-  const list = tier === "low" ? chips.slice(0, 10) : chips
+  const list = useMemo(() => (tier === "low" ? chips.slice(0, 10) : chips), [chips, tier])
 
   useEffect(() => {
     const el = box.current
@@ -27,17 +27,24 @@ export default function ChipPhysics({ chips, tier }: { chips: string[]; tier: Pe
       Bodies.rectangle(-30, H / 2, 60, H * 3, wall),
       Bodies.rectangle(W + 30, H / 2, 60, H * 3, wall),
     ])
+    const cols = Math.max(3, Math.floor((W - 80) / 130))
+    const colW = (W - 80) / cols
     const bodies = list.map((_, i) => {
       const node = chipEls.current[i]
       const w = node?.offsetWidth ?? 90
       const h = node?.offsetHeight ?? 34
-      const b = Bodies.rectangle(40 + Math.random() * (W - 80), -60 - i * 45, w, h, {
+      const col = i % cols
+      const row = Math.floor(i / cols)
+      const jitter = (Math.random() - 0.5) * Math.min(28, colW * 0.3)
+      const x = Math.min(W - w / 2 - 10, Math.max(w / 2 + 10, 40 + (col + 0.5) * colW + jitter))
+      const y = Math.max(-180, 44 - row * 48)
+      const b = Bodies.rectangle(x, y, w, h, {
         chamfer: { radius: h / 2 },
         restitution: 0.35,
         friction: 0.3,
         frictionAir: 0.012,
       })
-      Body.setAngle(b, (Math.random() - 0.5) * 0.6)
+      Body.setAngle(b, (Math.random() - 0.5) * 0.45)
       return b
     })
     Composite.add(engine.world, bodies)
@@ -54,7 +61,7 @@ export default function ChipPhysics({ chips, tier }: { chips: string[]; tier: Pe
     let visible = true
     let last = performance.now()
     const step = (t: number) => {
-      const dt = Math.min(32, t - last)
+      const dt = Math.min(16.667, Math.max(0, t - last))
       last = t
       Engine.update(engine, dt)
       bodies.forEach((b, i) => {
@@ -110,7 +117,7 @@ export default function ChipPhysics({ chips, tier }: { chips: string[]; tier: Pe
       <button
         type="button"
         onClick={() => setDrop((d) => d + 1)}
-        className="mt-3 inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-border bg-chip px-4 font-mono text-xs uppercase tracking-wider text-text-secondary transition-colors hover:border-accent hover:text-text"
+        className="mt-3 inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-border bg-chip px-4 font-body text-[13px] font-medium text-text-secondary transition-colors hover:border-accent hover:text-text"
       >
         ↻ Redrop
       </button>

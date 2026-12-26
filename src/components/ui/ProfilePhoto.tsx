@@ -39,7 +39,7 @@ export function ProfilePhoto({
           <span className="font-display text-[clamp(4rem,12vw,7rem)] italic text-text-secondary/80">
             SS
           </span>
-          <span className="absolute bottom-4 left-4 font-mono text-[11px] tracking-widest text-text-tertiary">
+          <span className="absolute bottom-4 left-4 font-mono text-xs tracking-widest text-text-tertiary">
             FIG. 01 — ENGINEER
           </span>
         </div>

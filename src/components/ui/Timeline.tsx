@@ -31,16 +31,16 @@ export function Timeline({
           {item.date && <p className="text-mono-label text-text-secondary">{item.date}</p>}
           <H className="text-subheading mt-2 text-text">{item.title}</H>
           {item.subtitle && (
-            <p className="mt-1 font-mono text-xs uppercase tracking-wider text-accent-hover">
+            <p className="mt-1 font-mono text-xs uppercase tracking-[0.06em] text-accent-text">
               {item.subtitle}
             </p>
           )}
-          <p className="text-body-large mt-3 max-w-2xl text-text-secondary">{item.description}</p>
+          <p className="text-body-large mt-3 max-w-[62ch] text-text-secondary">{item.description}</p>
           {item.projects && item.projects.length > 0 && (
             <ul className="mt-6 flex flex-col gap-4">
               {item.projects.map((p) => (
                 <li key={p.title} className="border-l border-border-muted py-2 pl-6">
-                  <SubH className="text-mono-label mb-2 text-accent-hover">{p.title}</SubH>
+                  <SubH className="text-mono-label mb-2 text-accent-text">{p.title}</SubH>
                   <p className="text-body-small text-text-secondary">{p.description}</p>
                 </li>
               ))}

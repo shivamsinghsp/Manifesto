@@ -232,14 +232,25 @@
     --space-24: 96px;
     --space-28: 112px;
     --space-32: 128px;
-    --section-y: clamp(4rem, 9vw, 8rem);
+    --section-y: clamp(3.75rem, 7.5vw, 6.75rem);
 
     /* Grid */
     --grid-cols: 12;
-    --grid-gap: clamp(1rem, 3vw, 2rem);
-    --gutter: clamp(1rem, 4vw, 2rem);
+    --grid-gap: clamp(1rem, 2.5vw, 2rem);
+    --gutter: clamp(1rem, 4vw, 2.5rem);
     --container-max: 1280px;
     --header-h: 72px;
+
+    /* Typography scale tokens */
+    --text-display: clamp(2.5rem, 1.5rem + 4vw, 5.25rem);
+    --text-display-secondary: clamp(1.9rem, 1.25rem + 2.2vw, 3.25rem);
+    --text-headline: clamp(1.45rem, 1.15rem + 1.05vw, 2rem);
+    --text-subheading: clamp(1.1875rem, 1.08rem + 0.35vw, 1.4375rem);
+    --text-body-large: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+    --text-body: 1rem;
+    --text-body-small: 0.9375rem;
+    --text-label: 0.8125rem;
+    --text-mono-label: 0.75rem;
 
     /* Radius */
     --radius-button: 10px;
@@ -259,8 +270,8 @@
     --duration-reveal: 600ms;
     --perspective-standard: 1000px;
 
-    /* Fonts (next/font variables are injected on <body>) */
-    --font-display: var(--font-instrument), "Instrument Serif", "Times New Roman", serif;
+    /* Fonts (next/font variables are injected on <html>) */
+    --font-display: var(--font-geist-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-body: var(--font-geist-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
   }
@@ -341,60 +352,63 @@
 @layer utilities {
   .text-display {
     font-family: var(--font-display);
-    font-size: clamp(3rem, 1.7rem + 5.4vw, 7rem);
-    font-weight: 400;
-    line-height: 0.96;
-    letter-spacing: -0.03em;
+    font-size: var(--text-display);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
   }
   .text-display-secondary {
     font-family: var(--font-display);
-    font-size: clamp(2.4rem, 1.6rem + 3vw, 4.25rem);
-    font-weight: 400;
-    line-height: 1.02;
-    letter-spacing: -0.025em;
+    font-size: var(--text-display-secondary);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
   }
   .text-headline {
     font-family: var(--font-display);
-    font-size: clamp(1.75rem, 1.3rem + 1.7vw, 2.75rem);
-    font-weight: 400;
-    line-height: 1.1;
-    letter-spacing: -0.015em;
+    font-size: var(--text-headline);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
   }
   .text-subheading {
     font-family: var(--font-body);
-    font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
-    font-weight: 500;
+    font-size: var(--text-subheading);
+    font-weight: 600;
     line-height: 1.3;
+    letter-spacing: -0.018em;
   }
   .text-body-large {
     font-family: var(--font-body);
-    font-size: clamp(1rem, 0.95rem + 0.3vw, 1.15rem);
-    line-height: 1.75;
+    font-size: var(--text-body-large);
+    line-height: 1.68;
   }
   .text-body {
     font-family: var(--font-body);
-    font-size: 1rem;
-    line-height: 1.6;
+    font-size: var(--text-body);
+    line-height: 1.62;
   }
   .text-body-small {
     font-family: var(--font-body);
-    font-size: 0.875rem;
-    line-height: 1.55;
+    font-size: var(--text-body-small);
+    line-height: 1.58;
   }
   .text-label {
     font-family: var(--font-body);
-    font-size: 0.8125rem;
+    font-size: var(--text-label);
     font-weight: 500;
     line-height: 1.4;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    letter-spacing: 0.03em;
   }
   .text-mono-label {
     font-family: var(--font-mono);
-    font-size: 0.6875rem;
+    font-size: var(--text-mono-label);
     font-weight: 500;
     line-height: 1.4;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
   }
 
@@ -670,8 +684,8 @@ html[data-motion="reduce"] ::view-transition-new(*) {
 .geo-chip {
   white-space: nowrap;
   font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.12em;
+  font-size: 12px;
+  letter-spacing: 0.08em;
   color: var(--color-text-secondary);
   background: rgb(var(--c-surface) / 0.88);
   border: 1px solid var(--color-border);
@@ -686,14 +700,15 @@ html[data-motion="reduce"] ::view-transition-new(*) {
 
 /* Giant footer name */
 .footer-name {
-  font-size: clamp(3.5rem, 15vw, 15rem);
-  letter-spacing: -0.04em;
+  font-size: clamp(3rem, 13.5vw, 13.5rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
   color: transparent;
-  -webkit-text-stroke: 1px rgb(var(--c-text) / 0.18);
-  background: linear-gradient(180deg, rgb(var(--c-text) / 0.1), transparent 85%);
+  -webkit-text-stroke: 1px rgb(var(--c-text) / 0.16);
+  background: linear-gradient(180deg, rgb(var(--c-text) / 0.09), transparent 85%);
   -webkit-background-clip: text;
   background-clip: text;
-  margin-bottom: -0.18em;
+  margin-bottom: -0.14em;
 }
 
 /* Corner-bracket frame on project imagery */
@@ -767,16 +782,16 @@ html[data-motion="reduce"] ::view-transition-new(*) {
     --c-text: 20 23 31; /* 15–18:1 */
     --c-text-secondary: 61 68 82; /* 8.2–9.8:1 */
     --c-text-tertiary: 90 97 112; /* 5.2–6.2:1 */
-    --c-accent: 0 117 138; /* 4.5:1+ (fills, borders, large text) */
-    --c-accent-hover: 0 95 112;
-    --c-accent-text: 0 95 112; /* 6.1–7.3:1 */
+    --c-accent: 194 65 12; /* 4.5:1+ (fills, borders, large text) */
+    --c-accent-hover: 158 50 8;
+    --c-accent-text: 158 50 8; /* 6.1–7.3:1 */
     --c-cta-bg: 20 23 31;
     --c-cta-text: 255 255 255;
     --c-cta-hover: 0 0 0;
     --c-success: 4 120 87;
     --c-warning: 180 83 9;
     --c-error: 190 18 60;
-    --c-glow: 0 117 138;
+    --c-glow: 194 65 12;
 
     --color-border: rgba(20, 23, 31, 0.14);
     --color-border-muted: rgba(20, 23, 31, 0.07);
@@ -784,7 +799,7 @@ html[data-motion="reduce"] ::view-transition-new(*) {
     --color-header: rgba(246, 244, 239, 0.78);
     --color-footer: rgba(238, 235, 227, 0.96);
     --color-overlay: rgba(20, 23, 31, 0.18);
-    --color-selection: rgba(0, 117, 138, 0.22);
+    --color-selection: rgba(194, 65, 12, 0.2);
     --atmo: 0.55;
     --grain-opacity: 0.02;
 
@@ -802,19 +817,19 @@ html[data-motion="reduce"] ::view-transition-new(*) {
     --dg-panel: rgba(255, 255, 255, 0.85);
     --dg-surface: #ffffff;
     --dg-bg: #eeebe3;
-    --dg-accent: #00758a;
-    --dg-accent-soft: rgba(0, 117, 138, 0.08);
+    --dg-accent: #c2410c;
+    --dg-accent-soft: rgba(194, 65, 12, 0.08);
     --dg-ok: #047857;
     --dg-warn: #b45309;
 
     --canvas-ink: #1b2130;
     --canvas-line: #a9b1bf;
-    --canvas-accent: #00758a;
+    --canvas-accent: #c2410c;
     --canvas-accent-2: #4f46e5;
     --canvas-ground: #e7e3d9;
     --canvas-fog: #f6f4ef;
     --canvas-glow: 0.25;
-    --skill-frontend: #00758a;
+    --skill-frontend: #c2410c;
     --skill-backend: #4338ca;
     --skill-database: #047857;
     --skill-enterprise: #92400e;

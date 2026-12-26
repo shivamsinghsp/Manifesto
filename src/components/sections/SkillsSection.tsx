@@ -50,7 +50,7 @@ export function SkillsSection() {
           </CanvasErrorBoundary>
         )}
         {mount === "ready" && !sceneUnavailable && (
-          <p className="pointer-events-none absolute bottom-2 left-1/2 -translate-x-1/2 font-mono text-[11px] tracking-widest text-text-tertiary">
+          <p className="pointer-events-none absolute bottom-2 left-1/2 -translate-x-1/2 font-mono text-xs tracking-[0.08em] text-text-tertiary">
             DRAG TO ROTATE
           </p>
         )}
@@ -71,7 +71,7 @@ export function SkillsSection() {
                 aria-pressed={on}
                 onClick={() => setSelected(on ? null : g.id)}
                 className={cn(
-                  "inline-flex min-h-[40px] items-center gap-2 rounded-full border px-4 font-mono text-xs uppercase tracking-wider transition-colors",
+                  "inline-flex min-h-[40px] items-center gap-2 rounded-full border px-4 font-body text-[13px] font-medium transition-colors",
                   on
                     ? "border-text-tertiary bg-text/10 text-text"
                     : "border-border text-text-secondary hover:border-text-tertiary hover:text-text"

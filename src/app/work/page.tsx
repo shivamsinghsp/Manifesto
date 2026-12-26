@@ -15,13 +15,13 @@ export default function WorkPage() {
   const [featured, ...others] = projects
   return (
     <>
-      <section className="bg-blueprint border-b border-border py-16 md:py-24">
+      <section className="bg-blueprint border-b border-border py-14 md:py-20">
         <div className="container-x">
-          <p className="text-mono-label animate-reveal-fade mb-6 text-text-tertiary">
+          <p className="text-mono-label animate-reveal-fade mb-5 text-text-tertiary">
             {"01. ARCHIVE"}
           </p>
-          <h1 className="text-display mb-8">Selected Work</h1>
-          <p className="text-body-large max-w-2xl text-text-secondary">
+          <h1 className="text-display mb-6">Selected Work</h1>
+          <p className="text-body-large max-w-[60ch] text-text-secondary">
             Full-stack applications, client platforms and enterprise systems — each documented with
             the engineering decisions behind it.
           </p>
@@ -66,7 +66,7 @@ export default function WorkPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span>
-                    <span className="text-subheading block text-text group-hover:text-accent-hover">
+                    <span className="text-subheading block text-text group-hover:text-accent-text">
                       {p.title}
                     </span>
                     <span className="text-mono-label mt-1 block text-text-tertiary md:hidden">
@@ -78,7 +78,7 @@ export default function WorkPage() {
                   </span>
                   <ArrowRight
                     aria-hidden="true"
-                    className="h-4 w-4 text-text-tertiary transition-transform group-hover:translate-x-1 group-hover:text-accent-hover"
+                    className="h-4 w-4 text-text-tertiary transition-transform group-hover:translate-x-1 group-hover:text-accent-text"
                   />
                 </NextLink>
               </li>

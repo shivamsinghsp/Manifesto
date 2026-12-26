@@ -25,7 +25,7 @@ const STATUS: Record<
 > = {
   in_range: {
     label: "Inside geofence",
-    tone: "text-accent-hover border-accent/40 bg-accent/10",
+    tone: "text-accent-text border-accent/40 bg-accent/10",
     Icon: ShieldCheck,
     note: "Attendance would be accepted.",
   },
@@ -149,7 +149,7 @@ export function GeoLab() {
           aria-label="Geofence map. Arrow keys move the user by 10 metres (Shift for 50). Plus and minus change the radius."
           aria-describedby="geo-readout"
           onKeyDown={onKey}
-          className="relative h-[360px] bg-surface-alt outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-hover sm:h-[440px] lg:col-span-8 lg:h-auto lg:min-h-[600px]"
+          className="relative h-[360px] bg-surface-alt outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-text sm:h-[440px] lg:col-span-8 lg:h-auto lg:min-h-[600px]"
         >
           {mount === "ready" ? (
             <CanvasErrorBoundary
@@ -180,7 +180,7 @@ export function GeoLab() {
               </span>
             </div>
           )}
-          <p className="pointer-events-none absolute bottom-3 left-3 right-3 font-mono text-[11px] leading-relaxed text-text-tertiary">
+          <p className="pointer-events-none absolute bottom-3 left-3 right-3 font-mono text-xs leading-relaxed text-text-tertiary">
             Drag the pin or tap the map to move · drag the edge handle to resize
           </p>
         </div>
@@ -200,7 +200,7 @@ export function GeoLab() {
             <p className="text-body-small mb-5 text-text-secondary">{meta.note}</p>
             <dl className="grid grid-cols-2 gap-x-4 gap-y-4 font-mono">
               <div>
-                <dt className="text-[11px] uppercase tracking-wider text-text-tertiary">
+                <dt className="text-xs uppercase tracking-wider text-text-tertiary">
                   Haversine distance
                 </dt>
                 <dd className="text-2xl text-text">
@@ -209,14 +209,14 @@ export function GeoLab() {
                 </dd>
               </div>
               <div>
-                <dt className="text-[11px] uppercase tracking-wider text-text-tertiary">Radius</dt>
+                <dt className="text-xs uppercase tracking-wider text-text-tertiary">Radius</dt>
                 <dd className="text-2xl text-text">
                   {radius}
                   <span className="ml-1 text-sm text-text-tertiary">m</span>
                 </dd>
               </div>
               <div>
-                <dt className="text-[11px] uppercase tracking-wider text-text-tertiary">
+                <dt className="text-xs uppercase tracking-wider text-text-tertiary">
                   {delta > 0 ? "Over by" : "Margin"}
                 </dt>
                 <dd className={cn("text-lg", delta > 0 ? "text-error" : "text-text")}>
@@ -224,7 +224,7 @@ export function GeoLab() {
                 </dd>
               </div>
               <div>
-                <dt className="text-[11px] uppercase tracking-wider text-text-tertiary">
+                <dt className="text-xs uppercase tracking-wider text-text-tertiary">
                   Offset (E, N)
                 </dt>
                 <dd className="text-lg text-text">
@@ -232,7 +232,7 @@ export function GeoLab() {
                 </dd>
               </div>
               <div className="col-span-2">
-                <dt className="text-[11px] uppercase tracking-wider text-text-tertiary">
+                <dt className="text-xs uppercase tracking-wider text-text-tertiary">
                   User lat / lon
                 </dt>
                 <dd className="text-sm text-text-secondary">
@@ -240,7 +240,7 @@ export function GeoLab() {
                 </dd>
               </div>
               <div className="col-span-2">
-                <dt className="text-[11px] uppercase tracking-wider text-text-tertiary">
+                <dt className="text-xs uppercase tracking-wider text-text-tertiary">
                   Office lat / lon
                 </dt>
                 <dd className="text-sm text-text-secondary">
@@ -253,7 +253,7 @@ export function GeoLab() {
           <div>
             <label
               htmlFor="geo-radius"
-              className="mb-2 flex justify-between font-mono text-[11px] uppercase tracking-wider text-text-tertiary"
+              className="mb-2 flex justify-between font-mono text-xs uppercase tracking-wider text-text-tertiary"
             >
               <span>Allowed radius</span>
               <span className="text-text">{radius} m</span>
@@ -271,7 +271,7 @@ export function GeoLab() {
           </div>
 
           <div>
-            <p className="mb-2 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+            <p className="mb-2 font-mono text-xs uppercase tracking-wider text-text-tertiary">
               Scenarios
             </p>
             <div className="grid grid-cols-2 gap-2">
@@ -289,7 +289,7 @@ export function GeoLab() {
               </button>
               <button
                 type="button"
-                className={cn(btn, "col-span-2", walking && "border-accent/60 text-accent-hover")}
+                className={cn(btn, "col-span-2", walking && "border-accent/60 text-accent-text")}
                 aria-pressed={walking}
                 onClick={() => setWalking((w) => !w)}
               >
@@ -304,7 +304,7 @@ export function GeoLab() {
           </div>
 
           <div>
-            <p className="mb-2 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+            <p className="mb-2 font-mono text-xs uppercase tracking-wider text-text-tertiary">
               Move user (10 m)
             </p>
             <div className="grid w-[156px] grid-cols-3 gap-1.5">
@@ -348,7 +348,7 @@ export function GeoLab() {
       </div>
 
       <div className="border-t border-border bg-chip p-5 font-mono text-xs leading-relaxed text-text-secondary sm:p-6">
-        <p className="mb-1 text-[11px] uppercase tracking-wider text-text-tertiary">
+        <p className="mb-1 text-xs uppercase tracking-wider text-text-tertiary">
           Validation (same rule as Shynr&apos;s attendance API)
         </p>
         <p>

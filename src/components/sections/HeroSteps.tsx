@@ -43,7 +43,7 @@ export function HeroSteps() {
 
   return (
     <div className="w-full">
-      <ol className="grid grid-cols-5 gap-1.5" aria-label="Engineering sequence">
+      <ol className="grid grid-cols-5 gap-2 sm:gap-2.5" aria-label="Engineering sequence">
         {heroSteps.map((s, i) => (
           <li key={s.id}>
             <button
@@ -52,17 +52,17 @@ export function HeroSteps() {
               aria-current={i === active ? "step" : undefined}
               className={cn(
                 "group flex min-h-[44px] w-full flex-col items-start justify-center gap-1.5 rounded-md px-1 text-left transition-colors",
-                i === active ? "text-accent-hover" : "text-text-tertiary hover:text-text-secondary"
+                i === active ? "text-accent-text" : "text-text-tertiary hover:text-text-secondary"
               )}
             >
               <span
                 aria-hidden="true"
                 className={cn(
                   "h-[2px] w-full origin-left rounded-full transition-all duration-500 ease-out-expo",
-                  i <= active ? "bg-accent-hover" : "bg-text/10"
+                  i <= active ? "bg-accent-text" : "bg-text/10"
                 )}
               />
-              <span className="font-mono text-[11px] leading-tight tracking-wide">
+              <span className="font-mono text-xs leading-tight tracking-normal">
                 <span className="block">0{i + 1}</span>
                 <span className="sr-only sm:not-sr-only sm:block sm:truncate"> {s.label}</span>
               </span>
@@ -71,11 +71,11 @@ export function HeroSteps() {
         ))}
       </ol>
       <p
-        className="mt-3 min-h-[3rem] font-mono text-xs leading-relaxed text-text-secondary"
+        className="mt-3 min-h-[2.75rem] font-body text-sm leading-relaxed text-text-secondary"
         aria-live="polite"
       >
-        <span className="text-accent-hover">{`0${active + 1} / ${step.label}`}</span> —{" "}
-        {step.annotation}
+        <span className="font-mono text-xs font-medium text-accent-text">{`0${active + 1} / ${step.label}`}</span>{" "}
+        — {step.annotation}
       </p>
     </div>
   )

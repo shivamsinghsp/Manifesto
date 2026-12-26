@@ -118,13 +118,13 @@ export function ContactForm() {
 
   const fieldClass = (field: ContactField) =>
     cn(
-      "w-full rounded-xl border bg-chip px-4 py-3 font-mono text-sm text-text transition-colors placeholder:text-text-tertiary/70 focus:border-accent-hover focus:outline-none focus:ring-1 focus:ring-accent-hover disabled:opacity-50",
+      "w-full rounded-xl border bg-chip px-4 py-3 font-body text-[15px] text-text transition-colors placeholder:text-text-tertiary focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent disabled:opacity-50",
       errors[field] ? "border-error/70" : "border-border"
     )
-  const labelClass = "mb-2 block font-mono text-xs uppercase tracking-wider text-text-secondary"
+  const labelClass = "mb-2 block font-body text-sm font-medium text-text"
   const errorText = (field: ContactField) =>
     errors[field] ? (
-      <p id={`${field}-error`} className="mt-1.5 font-mono text-xs text-error">
+      <p id={`${field}-error`} className="mt-1.5 font-body text-xs font-medium text-error">
         {errors[field]}
       </p>
     ) : null
@@ -136,12 +136,14 @@ export function ContactForm() {
     <section className="section-y relative">
       <div className="grid-container gap-y-14">
         <div className="col-span-full lg:col-span-5">
-          <p className="text-mono-label mb-8 text-text-tertiary">{"04. CONTACT"}</p>
-          <h1 className="text-display mb-8">
+          <p className="text-mono-label mb-6 text-text-tertiary">{"04. CONTACT"}</p>
+          <h1 className="text-display mb-6">
             {site.ctaHeadline.lead} <br />
-            <span className="italic text-text-secondary">{site.ctaHeadline.emphasis}</span>
+            <span className="font-normal italic text-text-secondary">
+              {site.ctaHeadline.emphasis}
+            </span>
           </h1>
-          <p className="text-body-large mb-12 max-w-md text-text-secondary">
+          <p className="text-body-large mb-10 max-w-[46ch] text-text-secondary">
             I&apos;m open to software engineering opportunities and technical collaborations.
             Whether you have an engineering challenge, an open role, or want to discuss full-stack
             architecture, send a note and I&apos;ll get back to you within 24 hours.
@@ -153,9 +155,9 @@ export function ContactForm() {
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href={mailto()}
-                  className="group inline-flex min-h-[44px] items-center gap-2 break-all font-mono text-base text-text transition-colors hover:text-accent-hover sm:text-lg"
+                  className="group inline-flex min-h-[44px] items-center gap-2 break-all font-body text-base font-medium text-text transition-colors hover:text-accent-text sm:text-[17px]"
                 >
-                  <Mail className="h-4 w-4 shrink-0 text-accent-hover" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-accent-text" aria-hidden="true" />
                   {site.email}
                   <ArrowUpRight
                     className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
@@ -202,9 +204,9 @@ export function ContactForm() {
 
         <div className="col-span-full lg:col-span-6 lg:col-start-7">
           <div className="rounded-2xl border border-border bg-surface/90 p-6 shadow-2xl backdrop-blur-xl sm:p-10">
-            <div className="mb-6 border-b border-border pb-6">
-              <h2 className="mb-1 font-display text-xl text-text">Send a message</h2>
-              <p className="font-mono text-xs text-text-secondary">Fields marked * are required.</p>
+            <div className="mb-6 border-b border-border pb-5">
+              <h2 className="text-headline mb-1.5 text-text">Send a message</h2>
+              <p className="text-body-small text-text-secondary">Fields marked * are required.</p>
             </div>
 
             <div
@@ -229,7 +231,7 @@ export function ContactForm() {
                   {Object.keys(errors).filter((k) => errors[k as ContactField]).length === 0 && (
                     <a
                       href={fallbackMailto}
-                      className="inline-flex min-h-[36px] items-center gap-1.5 self-start rounded-lg border border-accent/40 bg-accent/10 px-3 font-mono text-xs text-accent-hover hover:bg-accent/20"
+                      className="inline-flex min-h-[40px] items-center gap-1.5 self-start rounded-lg border border-accent/40 bg-accent/10 px-3 font-body text-xs font-medium text-accent-text hover:bg-accent/20"
                     >
                       Open in your email app{" "}
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -264,7 +266,7 @@ export function ContactForm() {
                 <div>
                   <label htmlFor="name" className={labelClass}>
                     Name{" "}
-                    <span aria-hidden="true" className="text-accent-hover">
+                    <span aria-hidden="true" className="text-accent-text">
                       *
                     </span>
                   </label>
@@ -310,7 +312,7 @@ export function ContactForm() {
               <div>
                 <label htmlFor="email" className={labelClass}>
                   Email{" "}
-                  <span aria-hidden="true" className="text-accent-hover">
+                  <span aria-hidden="true" className="text-accent-text">
                     *
                   </span>
                 </label>
@@ -336,7 +338,7 @@ export function ContactForm() {
               <div>
                 <label htmlFor="message" className={labelClass}>
                   Message{" "}
-                  <span aria-hidden="true" className="text-accent-hover">
+                  <span aria-hidden="true" className="text-accent-text">
                     *
                   </span>
                 </label>
@@ -358,7 +360,7 @@ export function ContactForm() {
                   {errorText("message") ?? <span />}
                   <p
                     id="message-count"
-                    className="shrink-0 font-mono text-[11px] text-text-tertiary"
+                    className="shrink-0 font-mono text-xs text-text-tertiary"
                   >
                     {data.message.trim().length}/{CONTACT_LIMITS.messageMax}
                   </p>

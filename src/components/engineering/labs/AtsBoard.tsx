@@ -51,7 +51,7 @@ export function AtsBoard() {
             onDrop={() => dragId && move(dragId, stage)}
             className="min-h-[160px] rounded-xl border border-dashed border-border bg-surface-alt/50 p-3"
           >
-            <h3 className="mb-2 flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+            <h3 className="mb-2 flex items-center justify-between font-mono text-xs uppercase tracking-wider text-text-tertiary">
               {stage}
               <span>{cards.filter((c) => c.stage === stage).length}</span>
             </h3>
@@ -67,11 +67,11 @@ export function AtsBoard() {
                     className="cursor-grab rounded-lg border border-border bg-surface p-3 shadow-sm active:cursor-grabbing"
                   >
                     <p className="text-sm font-medium text-text">{c.name}</p>
-                    <p className="font-mono text-[11px] text-text-tertiary">{c.role}</p>
+                    <p className="font-mono text-xs text-text-tertiary">{c.role}</p>
                     <div className="mt-2 flex gap-1.5">
                       <button
                         type="button"
-                        className={`${chipBtn} min-h-[32px] px-2`}
+                        className={`${chipBtn} min-h-[40px] min-w-[40px] px-2`}
                         disabled={si === 0}
                         onClick={() => move(c.id, STAGES[si - 1])}
                         aria-label={`Move ${c.name} back to ${STAGES[si - 1] ?? stage}`}
@@ -80,7 +80,7 @@ export function AtsBoard() {
                       </button>
                       <button
                         type="button"
-                        className={`${chipBtn} min-h-[32px] px-2`}
+                        className={`${chipBtn} min-h-[40px] min-w-[40px] px-2`}
                         disabled={si === STAGES.length - 1}
                         onClick={() => move(c.id, STAGES[si + 1])}
                         aria-label={`Advance ${c.name} to ${STAGES[si + 1] ?? stage}`}

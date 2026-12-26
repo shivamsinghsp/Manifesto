@@ -64,7 +64,7 @@ export function FollowChips({ tags }: { tags: string[] }) {
       {tags.slice(0, 3).map((t) => (
         <span
           key={t}
-          className="rounded-full border border-accent/40 bg-surface/90 px-2.5 py-1 font-mono text-[11px] text-accent-text shadow-md backdrop-blur"
+          className="rounded-full border border-accent/40 bg-surface/90 px-2.5 py-1 font-mono text-xs text-accent-text shadow-md backdrop-blur"
         >
           {t}
         </span>

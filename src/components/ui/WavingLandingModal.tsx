@@ -204,7 +204,7 @@ export function WavingLandingModal({
             <div className="mb-2 flex w-full select-none flex-wrap items-center justify-between gap-3 px-1">
               {/* Color Switcher Pills */}
               <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/60 p-1 backdrop-blur-md">
-                <span className="flex items-center gap-1 pl-2 pr-1 font-mono text-[10px] text-slate-400">
+                <span className="flex items-center gap-1 pl-2 pr-1 font-mono text-xs text-slate-400">
                   <Palette className="h-3 w-3 text-accent-text" aria-hidden="true" />
                   <span className="hidden sm:inline">Theme:</span>
                 </span>
@@ -216,7 +216,7 @@ export function WavingLandingModal({
                       key={key}
                       type="button"
                       onClick={() => setSelectedTheme(key)}
-                      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[11px] transition-all duration-200 ${
+                      className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full px-3 py-1 font-mono text-xs transition-all duration-200 ${
                         isActive
                           ? "border border-white/20 bg-white/15 font-medium text-white shadow-[0_0_10px_rgba(255,255,255,0.15)]"
                           : "border border-transparent text-slate-400 hover:bg-white/5 hover:text-white"
@@ -281,7 +281,7 @@ export function WavingLandingModal({
               <button
                 type="button"
                 onClick={handleClose}
-                className="cursor-pointer font-mono text-[11px] text-white/50 transition-colors hover:text-white focus:underline focus:outline-none"
+                className="min-h-[40px] cursor-pointer px-3 font-mono text-xs text-white/60 transition-colors hover:text-white focus:underline focus:outline-none"
               >
                 Click anywhere outside the poster or press ESC to enter portfolio ↓
               </button>

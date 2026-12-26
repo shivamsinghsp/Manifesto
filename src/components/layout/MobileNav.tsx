@@ -123,7 +123,7 @@ export function MobileNav() {
         <NextLink
           href="/"
           onClick={() => close(false)}
-          className="flex min-h-[44px] items-center gap-2 font-display text-xl tracking-tight"
+          className="flex min-h-[44px] items-center gap-2.5 font-display text-sm font-semibold tracking-[0.06em]"
         >
           <span aria-hidden="true" className="inline-block h-2 w-2 rounded-full bg-accent" />
           {site.shortName}
@@ -161,7 +161,7 @@ export function MobileNav() {
                   // Also closes when the link points at the current page (pathname won't change).
                   onClick={() => close(false)}
                   className={cn(
-                    "group flex min-h-[64px] items-center justify-between gap-4 py-3 font-display text-[clamp(2.25rem,9vw,3.25rem)] leading-none tracking-tight transition-colors",
+                    "group flex min-h-[60px] items-center justify-between gap-4 py-3 font-display text-[clamp(1.75rem,7vw,2.5rem)] font-semibold leading-none tracking-[-0.03em] transition-colors",
                     active ? "text-accent-text" : "text-text hover:text-accent-text"
                   )}
                 >

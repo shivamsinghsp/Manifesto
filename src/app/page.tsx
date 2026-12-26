@@ -38,10 +38,10 @@ export default function Home() {
         className="hero-track bg-atmosphere relative border-b border-border"
       >
         <div className="lg:sticky lg:top-[var(--header-h)] lg:h-[calc(100svh-var(--header-h))] lg:min-h-[560px]">
-          <div className="grid-container h-full items-center gap-y-10 py-12 md:py-16 lg:py-0">
+          <div className="grid-container h-full items-center gap-y-10 py-10 md:py-14 lg:py-0">
             <div className="relative z-10 col-span-full flex flex-col items-start lg:col-span-6">
               <ul
-                className="animate-reveal-fade mb-5 flex flex-col gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-text-secondary"
+                className="animate-reveal-fade mb-5 flex flex-col gap-2 font-mono text-xs uppercase tracking-[0.08em] text-text-secondary"
                 aria-label="Status"
               >
                 <li className="inline-flex items-center gap-2 text-text">
@@ -51,16 +51,18 @@ export default function Home() {
                   </span>
                   {availability.label}
                 </li>
-                <li className="flex flex-wrap items-center gap-x-2 gap-y-2">
-                  <span>Kanpur, IN</span>
-                  <span aria-hidden="true" className="text-text-tertiary">
-                    ·
+                <li className="flex flex-wrap items-center gap-x-2.5 gap-y-2">
+                  <span className="whitespace-nowrap">Kanpur, IN</span>
+                  <span className="inline-flex items-center gap-2">
+                    <span aria-hidden="true" className="hidden text-text-tertiary sm:inline">
+                      ·
+                    </span>
+                    <span>{site.jobTitle}, full-stack</span>
                   </span>
-                  <span>{site.jobTitle}, full-stack</span>
-                  <SayHiChip className="ml-1 inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-dashed border-border px-3 normal-case tracking-normal text-text-secondary transition-colors hover:border-accent hover:text-accent-text" />
+                  <SayHiChip className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-dashed border-border px-3 normal-case tracking-normal text-text-secondary transition-colors hover:border-accent hover:text-accent-text" />
                 </li>
               </ul>
-              <div className="mb-6 h-5 w-full overflow-hidden">
+              <div className="mb-5 h-5 w-full overflow-hidden">
                 <TypedLine
                   lines={[
                     "whoami  # software engineer, full-stack",
@@ -69,12 +71,12 @@ export default function Home() {
                   ]}
                 />
               </div>
-              <h1 id="hero-title" className="text-display mb-7 text-text">
+              <h1 id="hero-title" className="text-display mb-6 text-text">
                 <span className="line-mask">
                   <span style={line(0)}>Engineering </span>
                 </span>
                 <span className="line-mask">
-                  <span style={line(1)} className="italic text-text-secondary">
+                  <span style={line(1)} className="font-normal italic text-text-secondary">
                     systems that{" "}
                   </span>
                 </span>
@@ -83,14 +85,14 @@ export default function Home() {
                 </span>
               </h1>
               <p
-                className="text-body-large animate-rise mb-9 max-w-md text-text-secondary"
+                className="text-body-large animate-rise mb-8 max-w-[46ch] text-text-secondary"
                 style={{ animationDelay: "200ms" }}
               >
                 Hi, I&apos;m Shivam. I build full-stack web applications, enterprise platforms, and
                 interactive digital products — from architecture to deployment.
               </p>
               <div
-                className="animate-rise mb-10 flex flex-wrap gap-3"
+                className="animate-rise mb-8 flex flex-wrap gap-3"
                 style={{ animationDelay: "280ms" }}
               >
                 <Magnetic>
@@ -105,13 +107,13 @@ export default function Home() {
                 </Magnetic>
               </div>
               <div
-                className="animate-reveal-fade w-full max-w-lg"
+                className="animate-reveal-fade w-full max-w-xl"
                 style={{ animationDelay: "600ms" }}
               >
                 <HeroSteps />
               </div>
             </div>
-            <div className="relative col-span-full h-[340px] overflow-hidden rounded-2xl border border-border bg-surface/60 sm:h-[420px] lg:col-span-6 lg:h-[min(640px,76vh)] lg:border-transparent lg:bg-transparent">
+            <div className="relative col-span-full h-[300px] overflow-hidden rounded-2xl border border-border bg-surface/60 sm:h-[400px] lg:col-span-6 lg:h-[min(620px,74vh)] lg:border-transparent lg:bg-transparent">
               <HeroCanvas />
               {site.features.mascot && (
                 <Mascot className="absolute bottom-3 left-3 z-10 h-[72px] w-[66px] sm:h-[96px] sm:w-[88px] lg:bottom-8 lg:left-2" />
@@ -120,7 +122,7 @@ export default function Home() {
           </div>
           <p
             aria-hidden="true"
-            className="pointer-events-none absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-2 font-mono text-[11px] tracking-[0.3em] text-text-tertiary lg:flex"
+            className="pointer-events-none absolute bottom-5 left-1/2 hidden -translate-x-1/2 items-center gap-2 font-mono text-xs tracking-[0.2em] text-text-tertiary lg:flex"
           >
             SCROLL <ArrowDown className="h-3.5 w-3.5 motion-safe:animate-bounce" />
           </p>
@@ -202,11 +204,11 @@ export default function Home() {
           >
             <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
               <div>
-                <p className="mb-5 flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-accent-hover">
-                  <span aria-hidden="true" className="h-[2px] w-8 rounded-full bg-accent-hover" />
+                <p className="mb-4 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.08em] text-accent-text">
+                  <span aria-hidden="true" className="h-[2px] w-7 rounded-full bg-accent-text" />
                   Interactive model
                 </p>
-                <h3 className="mb-4 font-display text-3xl text-text">Geospatial validation</h3>
+                <h3 className="text-headline mb-4 text-text">Geospatial validation</h3>
                 <p className="text-body-large mb-8 text-text-secondary">
                   A 3D map model of the Haversine distance check and geofencing rules behind
                   Shynr&apos;s attendance flow. Drag a user pin, resize the fence, and watch the
@@ -294,7 +296,7 @@ export default function Home() {
           <div className="col-span-full lg:col-span-5 lg:col-start-8" data-reveal>
             <p className="text-mono-label mb-3 text-text-tertiary">{"07. ABOUT"}</p>
             <h2 id="about-h" className="text-display-secondary mb-6">
-              Systems <span className="italic text-text-secondary">over</span> symptoms.
+              Systems <span className="font-normal italic text-text-secondary">over</span> symptoms.
             </h2>
             <p className="text-body-large mb-5 text-text-secondary">
               I enjoy turning complex requirements into clear systems, building practical
@@ -331,11 +333,13 @@ export default function Home() {
           className="bg-blueprint pointer-events-none absolute inset-0 opacity-50"
         />
         <div className="container-x relative flex flex-col items-center" data-reveal>
-          <h2 id="cta-h" className="text-display mb-8">
+          <h2 id="cta-h" className="text-display mb-6">
             {site.ctaHeadline.lead} <br />
-            <span className="italic text-text-secondary">{site.ctaHeadline.emphasis}</span>
+            <span className="font-normal italic text-text-secondary">
+              {site.ctaHeadline.emphasis}
+            </span>
           </h2>
-          <p className="text-body-large mx-auto mb-12 max-w-2xl text-text-secondary">
+          <p className="text-body-large mx-auto mb-10 max-w-xl text-text-secondary">
             {availability.detail} Send a note and I&apos;ll get back to you.
           </p>
           <Magnetic>

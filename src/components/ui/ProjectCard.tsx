@@ -56,7 +56,7 @@ export function ProjectCard({ project, featured = false, priority = false, class
       {project.tags.slice(0, featured ? 5 : 3).map((t) => (
         <li
           key={t}
-          className="rounded-full border border-border bg-chip px-2.5 py-0.5 font-mono text-[11px] text-chip-text"
+          className="rounded-full border border-border bg-chip px-2.5 py-0.5 font-mono text-xs text-chip-text"
         >
           {t}
         </li>
@@ -74,16 +74,16 @@ export function ProjectCard({ project, featured = false, priority = false, class
           <article className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">{image}</div>
             <div className="flex flex-col lg:col-span-5">
-              <p className="mb-4 flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-accent-text">
-                <span aria-hidden="true" className="h-[2px] w-6 rounded-full bg-accent-hover" />
+              <p className="mb-3 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.08em] text-accent-text">
+                <span aria-hidden="true" className="h-[2px] w-6 rounded-full bg-accent-text" />
                 {project.category}
               </p>
-              <h3 className="mb-4 font-display text-[clamp(1.75rem,1.4rem+1.4vw,2.5rem)] leading-tight text-text transition-colors group-hover:text-accent-text">
+              <h3 className="text-headline mb-3 text-text transition-colors group-hover:text-accent-text">
                 {project.title}
               </h3>
               <p className="text-body-large mb-5 text-text-secondary">{project.shortDescription}</p>
-              <div className="mb-8">{chips}</div>
-              <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-accent-text">
+              <div className="mb-7">{chips}</div>
+              <span className="inline-flex items-center gap-1.5 font-body text-sm font-medium text-accent-text">
                 Explore case study
                 <ArrowUpRight
                   aria-hidden="true"
@@ -101,15 +101,15 @@ export function ProjectCard({ project, featured = false, priority = false, class
     <TiltCard className={cn("rounded-2xl", className)}>
       <TransitionLink
         href={href}
-        className="group flex h-full flex-col rounded-2xl border border-border bg-surface/70 p-4 shadow-lg transition-[border-color,box-shadow] duration-300 hover:border-accent/40 hover:shadow-[0_12px_32px_-6px_rgb(var(--c-glow)/0.15)] sm:p-6"
+        className="group flex h-full flex-col rounded-2xl border border-border bg-surface/70 p-5 shadow-lg transition-[border-color,box-shadow] duration-300 hover:border-accent/40 hover:shadow-[0_12px_32px_-6px_rgb(var(--c-glow)/0.15)] sm:p-6"
       >
         <article className="flex h-full flex-col">
           <div className="mb-5">{image}</div>
-          <div className="mb-2.5 flex items-start justify-between gap-3">
-            <h3 className="font-display text-xl text-text transition-colors group-hover:text-accent-text">
+          <div className="mb-2 flex items-start justify-between gap-3">
+            <h3 className="text-subheading text-text transition-colors group-hover:text-accent-text">
               {project.title}
             </h3>
-            <span className="shrink-0 pt-1 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+            <span className="shrink-0 pt-1 font-mono text-xs text-text-tertiary">
               {project.category}
             </span>
           </div>
@@ -118,7 +118,7 @@ export function ProjectCard({ project, featured = false, priority = false, class
           </p>
           <div className="mb-5">{chips}</div>
           <div className="mt-auto flex items-center justify-between border-t border-border pt-4">
-            <span className="font-mono text-xs text-text-secondary transition-colors group-hover:text-accent-text">
+            <span className="font-body text-sm font-medium text-text-secondary transition-colors group-hover:text-accent-text">
               Read case study
             </span>
             <ArrowRight

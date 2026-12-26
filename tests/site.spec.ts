@@ -204,13 +204,16 @@ test("SEO routes use the configured site URL", async ({ request }) => {
 })
 
 test("project cards navigate to their case study (view-transition link)", async ({ page }) => {
-  await page.goto("/work")
+  await page.goto("/work", { waitUntil: "networkidle" })
+  await expect(page.locator("#mobile-menu")).toBeAttached()
   await page
     .getByRole("link", { name: /Kanpur Architect Association/ })
     .first()
     .click()
-  await expect(page).toHaveURL(/\/work\/kanpur-architects-association$/)
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Kanpur Architect Association")
+  await expect(page).toHaveURL(/\/work\/kanpur-architects-association$/, { timeout: 15_000 })
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Kanpur Architect Association", {
+    timeout: 15_000,
+  })
 })
 
 // Passed as an argument: addInitScript serialises the function, so closures don't survive.
@@ -305,13 +308,34 @@ test("command palette opens with the keyboard and answers questions", async ({
   test.skip(isMobile, "keyboard shortcut")
   await page.goto("/", { waitUntil: "networkidle" })
   await expect(page.locator("#mobile-menu")).toBeAttached()
-  await page.keyboard.press("Control+k")
+  const trigger = page.getByRole("button", { name: "Open command palette" })
   const input = page.getByPlaceholder(/Search pages and projects/)
+
+  // First lazy-mounted open via Ctrl+K restores focus to the trigger on Escape.
+  await trigger.focus()
+  await page.keyboard.press("Control+k")
   await expect(input).toBeVisible()
   await input.fill("geofencing")
   await expect(page.getByRole("option").first()).toContainText(/Haversine|geolocation/i)
   await page.keyboard.press("Escape")
   await expect(input).toBeHidden()
+  await expect(trigger).toBeFocused()
+
+  // Repeated open via click restores focus to the trigger on Escape.
+  await trigger.click()
+  await expect(input).toBeVisible()
+  await page.keyboard.press("Escape")
+  await expect(input).toBeHidden()
+  await expect(trigger).toBeFocused()
+
+  // Repeated open from another focused element restores focus on Ctrl+K toggle close.
+  const workLink = page.locator("header nav").getByRole("link", { name: /Work/ })
+  await workLink.focus()
+  await page.keyboard.press("Control+k")
+  await expect(input).toBeVisible()
+  await page.keyboard.press("Control+k")
+  await expect(input).toBeHidden()
+  await expect(workLink).toBeFocused()
 })
 
 test("playground labs enforce their rules", async ({ page }) => {

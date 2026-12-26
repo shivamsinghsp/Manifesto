@@ -28,10 +28,10 @@ function Category({
     <section aria-labelledby={id} className="section-y border-b border-border">
       <div className="grid-container gap-y-10">
         <div className="col-span-full md:col-span-3">
-          <div className="flex items-center justify-between border-b border-border pb-4 md:sticky md:top-28 md:block md:border-b-0 md:border-t md:pt-4">
+          <div className="flex items-center justify-between border-b border-border pb-4 md:sticky md:top-[calc(var(--header-h)+1.5rem)] md:block md:border-b-0 md:border-t md:pt-4">
             <div>
               <p className="text-mono-label mb-2 text-text-tertiary">{"CATEGORY"}</p>
-              <h2 id={id} className="text-display-secondary text-[2rem]">
+              <h2 id={id} className="text-headline text-text">
                 {title}
               </h2>
             </div>
@@ -59,22 +59,22 @@ export default function ExperiencePage() {
 
   return (
     <>
-      <section className="bg-blueprint border-b border-border py-16 md:py-24">
+      <section className="bg-blueprint border-b border-border py-14 md:py-20">
         <div className="container-x">
-          <p className="text-mono-label animate-reveal-fade mb-6 text-text-tertiary">
+          <p className="text-mono-label animate-reveal-fade mb-5 text-text-tertiary">
             {"02. TIMELINE"}
           </p>
-          <h1 className="text-display mb-8">Experience</h1>
-          <p className="text-body-large mb-8 max-w-2xl text-text-secondary">
+          <h1 className="text-display mb-6">Experience</h1>
+          <p className="text-body-large mb-8 max-w-[60ch] text-text-secondary">
             A ledger of where I&apos;ve worked, what I built there and what I studied. Every date
             and duration on this page comes from one data file.
           </p>
           <a
             href={site.resumePath}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-border bg-chip px-5 font-mono text-xs uppercase tracking-wider text-text transition-colors hover:border-accent/50 hover:text-accent-hover"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-border bg-chip px-5 font-body text-sm font-medium text-text transition-colors hover:border-accent/50 hover:text-accent-text"
           >
             Resume (PDF){" "}
-            <span aria-hidden="true" className="text-accent-hover">
+            <span aria-hidden="true" className="text-accent-text">
               ↗
             </span>
           </a>
