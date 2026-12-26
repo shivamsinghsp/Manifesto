@@ -205,7 +205,7 @@ export function WavingLandingModal({
               {/* Color Switcher Pills */}
               <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/60 p-1 backdrop-blur-md">
                 <span className="flex items-center gap-1 pl-2 pr-1 font-mono text-[10px] text-slate-400">
-                  <Palette className="h-3 w-3 text-cyan-400" />
+                  <Palette className="h-3 w-3 text-accent-text" aria-hidden="true" />
                   <span className="hidden sm:inline">Theme:</span>
                 </span>
                 {(Object.keys(POSTER_THEMES) as PosterThemeKey[]).map((key) => {
@@ -237,10 +237,10 @@ export function WavingLandingModal({
                 ref={closeButtonRef}
                 onClick={handleClose}
                 type="button"
-                className="ml-auto inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 font-mono text-xs text-white shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-105 hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-cyan-400 active:scale-95"
+                className="ml-auto inline-flex min-h-[40px] items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 font-mono text-xs text-white shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-105 hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-accent active:scale-95"
               >
                 <span>ENTER PORTFOLIO</span>
-                <X className="h-3.5 w-3.5 text-white/80" />
+                <X className="h-3.5 w-3.5 text-white/80" aria-hidden="true" />
               </button>
             </div>
 

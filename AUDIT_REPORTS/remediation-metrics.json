@@ -1,0 +1,207 @@
+{
+  "workAssistant": {
+    "light": {
+      "disabledState": {
+        "disabled": true,
+        "opacity": "0.55",
+        "bg": "rgb(21, 20, 18)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "hoverState": {
+        "disabled": false,
+        "bg": "rgb(21, 20, 18)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "focusable": true,
+      "mismatchStrong": {
+        "color": "rgb(21, 20, 18)",
+        "cardBg": "rgba(21, 20, 18, 0.04)"
+      }
+    },
+    "dark": {
+      "disabledState": {
+        "disabled": true,
+        "opacity": "0.55",
+        "bg": "rgb(237, 234, 227)",
+        "color": "rgb(14, 14, 13)"
+      },
+      "hoverState": {
+        "disabled": false,
+        "bg": "rgb(237, 234, 227)",
+        "color": "rgb(14, 14, 13)"
+      },
+      "focusable": true,
+      "mismatchStrong": {
+        "color": "rgb(237, 234, 227)",
+        "cardBg": "rgba(237, 234, 227, 0.04)"
+      }
+    }
+  },
+  "cspReportOnly": {
+    "header": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+    "enforcingHeader": null,
+    "light": [
+      {
+        "violatedDirective": "script-src",
+        "blockedURI": "eval"
+      }
+    ],
+    "dark": [
+      {
+        "violatedDirective": "script-src",
+        "blockedURI": "eval"
+      }
+    ],
+    "otherRouteViolations": [
+      {
+        "route": "/work",
+        "v": [
+          {
+            "violatedDirective": "script-src",
+            "blockedURI": "eval"
+          }
+        ]
+      },
+      {
+        "route": "/work/shynr",
+        "v": [
+          {
+            "violatedDirective": "script-src",
+            "blockedURI": "eval"
+          }
+        ]
+      },
+      {
+        "route": "/playground",
+        "v": [
+          {
+            "violatedDirective": "script-src",
+            "blockedURI": "eval"
+          }
+        ]
+      },
+      {
+        "route": "/contact",
+        "v": [
+          {
+            "violatedDirective": "script-src",
+            "blockedURI": "eval"
+          }
+        ]
+      },
+      {
+        "route": "/resume",
+        "v": [
+          {
+            "violatedDirective": "script-src",
+            "blockedURI": "eval"
+          }
+        ]
+      }
+    ]
+  },
+  "rateLimitApiAnalytics": {
+    "ok200Count": 60,
+    "rateLimited429Count": 2,
+    "retryAfterHeader": "60"
+  },
+  "webglContextLoss": {
+    "heroDefaultPrevented": true,
+    "heroFallbackVisibleAfterLoss": true,
+    "heroFallbackHiddenAfterRestore": false,
+    "skillsDragHintHiddenOnLoss": true,
+    "geoLabSwitchedTo2DFallback": true
+  },
+  "geofencing2dKeyboard": {
+    "scrollUnchangedOnArrowKey": true,
+    "valBefore": "144",
+    "valAfter": "172",
+    "valueTextBefore": "144 metres, outside geofence",
+    "valueTextAfter": "172 metres, outside geofence"
+  },
+  "responsiveMatrix": [
+    {
+      "viewport": "320x568",
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "375x812",
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "390x844",
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "768x1024",
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "1024x768",
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "1440x900",
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "maxOverflow": 0,
+      "errors": []
+    }
+  ],
+  "cspStrictInlineProbe": {
+    "totalViolations": 82,
+    "scriptSrcInlineCount": 49,
+    "scriptSrcEvalCount": 0,
+    "styleSrcInlineCount": 33,
+    "samples": [
+      {
+        "directive": "script-src-elem",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "script-src-elem",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "style-src-attr",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "style-src-attr",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "style-src-attr",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "style-src-attr",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "style-src-attr",
+        "blockedURI": "inline",
+        "sample": ""
+      },
+      {
+        "directive": "style-src-attr",
+        "blockedURI": "inline",
+        "sample": ""
+      }
+    ]
+  }
+}

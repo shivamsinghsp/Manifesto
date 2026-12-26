@@ -2,6 +2,7 @@ import { NextResponse } from "next/server"
 import { Resend } from "resend"
 import { contactSchema, CONTACT_LIMITS, fieldErrorsFrom } from "@/lib/contact"
 import { rateLimit } from "@/lib/rate-limit"
+import { clientIp } from "@/lib/request"
 import { site } from "@/content/site"
 
 export const runtime = "nodejs"
@@ -11,11 +12,6 @@ const SEND_TIMEOUT_MS = 10_000
 
 const json = (body: Record<string, unknown>, status = 200, headers?: HeadersInit) =>
   NextResponse.json(body, { status, headers })
-
-function clientIp(request: Request) {
-  const fwd = request.headers.get("x-forwarded-for")
-  return fwd?.split(",")[0]?.trim() || request.headers.get("x-real-ip") || "unknown"
-}
 
 export async function POST(request: Request) {
   const length = Number(request.headers.get("content-length") || 0)
@@ -83,10 +79,8 @@ export async function POST(request: Request) {
     )
   }
 
-  const to =
-    process.env.CONTACT_TO_EMAIL?.trim() || process.env.CONTACT_EMAIL?.trim() || site.email
-  const from =
-    process.env.CONTACT_FROM_EMAIL?.trim() || "Portfolio Contact <onboarding@resend.dev>"
+  const to = process.env.CONTACT_TO_EMAIL?.trim() || process.env.CONTACT_EMAIL?.trim() || site.email
+  const from = process.env.CONTACT_FROM_EMAIL?.trim() || "Portfolio Contact <onboarding@resend.dev>"
 
   const text = [
     `Name: ${name}`,

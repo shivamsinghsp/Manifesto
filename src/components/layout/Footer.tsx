@@ -9,7 +9,7 @@ import { skillGroups } from "@/content/skills"
 const stack = skillGroups.flatMap((g) => g.items)
 
 const linkClass =
-  "inline-flex min-h-[32px] items-center text-body-small text-text-secondary transition-colors duration-200 hover:text-accent-text"
+  "inline-flex min-h-[40px] items-center text-body-small text-text-secondary transition-colors duration-200 hover:text-accent-text"
 
 export function Footer() {
   return (

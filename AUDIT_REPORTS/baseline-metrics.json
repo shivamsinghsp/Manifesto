@@ -1,0 +1,3797 @@
+{
+  "meta": {
+    "baseUrl": "http://127.0.0.1:3105",
+    "timestamp": "2026-12-25T16:40:02.505Z",
+    "chromiumVersion": "156.0.8078.4"
+  },
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Shivam Singh — Software Engineer",
+      "metaDesc": "Full-stack engineer building web applications, enterprise platforms, and interactive digital products. Next.js, React, TypeScript, MongoDB, SharePoint.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app",
+      "ogTitle": "Shivam Singh — Software Engineer",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Engineering systems that ship."
+      ],
+      "imgCount": 3,
+      "svgCount": 25,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 1,
+        "nav": 2,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 7418
+    },
+    {
+      "route": "/work",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Selected Work | Shivam Singh",
+      "metaDesc": "Case studies of full-stack products, client platforms, enterprise SharePoint work and QA engineering by Shivam Singh.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/work",
+      "ogTitle": "Selected Work | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Selected Work"
+      ],
+      "imgCount": 3,
+      "svgCount": 20,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 1,
+        "nav": 2,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 3516
+    },
+    {
+      "route": "/work/shynr",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Shynr — HRMS & Job Portal — Case Study | Shivam Singh",
+      "metaDesc": "A Next.js application combining an internal HRMS with a public job portal: GPS geofenced attendance, role-based access control and an ATS pipeline.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/work/shynr",
+      "ogTitle": "Shynr — HRMS & Job Portal — Case Study | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/work/shynr/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Shynr — HRMS & Job Portal"
+      ],
+      "imgCount": 5,
+      "svgCount": 16,
+      "brokenImgs": [
+        "/_next/image?url=%2Fimages%2Fprojects%2Fshynr%2F04-admin-dashboard.png&w=1920&q=75"
+      ],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 5,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 5779
+    },
+    {
+      "route": "/work/kanpur-architects-association",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Kanpur Architect Association — Case Study | Shivam Singh",
+      "metaDesc": "The website of an architects' association established in 1984: public pages, a members directory, an events calendar, a members portal and an admin panel for content, members, events and ad campaigns.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/work/kanpur-architects-association",
+      "ogTitle": "Kanpur Architect Association — Case Study | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/work/kanpur-architects-association/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Kanpur Architect Association"
+      ],
+      "imgCount": 11,
+      "svgCount": 14,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 5,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 4219
+    },
+    {
+      "route": "/work/aao-seekhe",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "AaoSeekhe — Case Study | Shivam Singh",
+      "metaDesc": "A multi-page website for an education-services company, with animated UI and validated enquiry forms that send email through serverless API routes.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/work/aao-seekhe",
+      "ogTitle": "AaoSeekhe — Case Study | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/work/aao-seekhe/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "AaoSeekhe"
+      ],
+      "imgCount": 3,
+      "svgCount": 15,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 5,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 4421
+    },
+    {
+      "route": "/work/sharepoint-knowledge-hub",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Enterprise SharePoint Knowledge Hub — Case Study | Shivam Singh",
+      "metaDesc": "A SharePoint Online knowledge hub for a large enterprise client: a homepage, a filterable document library and an SME Finder, built as SPFx 1.20 web parts in React and TypeScript.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/work/sharepoint-knowledge-hub",
+      "ogTitle": "Enterprise SharePoint Knowledge Hub — Case Study | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/work/sharepoint-knowledge-hub/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Enterprise SharePoint Knowledge Hub"
+      ],
+      "imgCount": 0,
+      "svgCount": 16,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 5,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 4493
+    },
+    {
+      "route": "/work/pledge-portal-qa",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "PLEDGE Portal — QA & Verification — Case Study | Shivam Singh",
+      "metaDesc": "QA only: functional, workflow and regression testing of PLEDGE, the Government of Uttar Pradesh portal for private industrial park development and MSME growth.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/work/pledge-portal-qa",
+      "ogTitle": "PLEDGE Portal — QA & Verification — Case Study | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/work/pledge-portal-qa/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "PLEDGE Portal — QA & Verification"
+      ],
+      "imgCount": 0,
+      "svgCount": 16,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 5,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 6893
+    },
+    {
+      "route": "/experience",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Experience | Shivam Singh",
+      "metaDesc": "Full Stack Developer at Rapsora Technologies Private Limited, Software Engineering Intern at Androcoders, B.Tech in Information Technology (Graduated) — Shivam Singh's career log.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/experience",
+      "ogTitle": "Experience | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Experience"
+      ],
+      "imgCount": 0,
+      "svgCount": 14,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 1,
+        "nav": 2,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 3556
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Manifesto | Shivam Singh",
+      "metaDesc": "Shivam Singh's background, engineering philosophy and education — systems over symptoms.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/about",
+      "ogTitle": "Manifesto | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Systems over Symptoms."
+      ],
+      "imgCount": 0,
+      "svgCount": 8,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 1,
+        "nav": 2,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 2870
+    },
+    {
+      "route": "/playground",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Engineering Playground | Shivam Singh",
+      "metaDesc": "Interactive models of systems Shivam Singh has built: a 3D geofencing lab, an RBAC sandbox, an ATS pipeline board, a QA state-machine simulator and a rate-limiter visualiser.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/playground",
+      "ogTitle": "Engineering Playground | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Interactive models"
+      ],
+      "imgCount": 0,
+      "svgCount": 26,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 2,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 5097
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Contact | Shivam Singh",
+      "metaDesc": "Get in touch with Shivam Singh — a full-stack engineer open to software engineering roles and technical collaborations.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/contact",
+      "ogTitle": "Contact | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Let's build systems."
+      ],
+      "imgCount": 0,
+      "svgCount": 14,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 1,
+        "nav": 2,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 1655
+    },
+    {
+      "route": "/resume",
+      "status": 200,
+      "reloadStatus": 200,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedReqs": [],
+      "title": "Resume | Shivam Singh",
+      "metaDesc": "Shivam Singh: Software Engineer · Full-Stack Developer. Experience, projects, skills and education — the same content as the downloadable PDF.",
+      "canonical": "https://myportfolio-gilt-xi-63.vercel.app/resume",
+      "ogTitle": "Resume | Shivam Singh",
+      "ogImage": "https://myportfolio-gilt-xi-63.vercel.app/opengraph-image",
+      "twitterCard": "summary_large_image",
+      "robots": "index, follow",
+      "h1s": [
+        "Shivam Singh"
+      ],
+      "imgCount": 0,
+      "svgCount": 11,
+      "brokenImgs": [],
+      "missingAlt": 0,
+      "emptyRoleImgs": 0,
+      "jsonLdCount": 1,
+      "extLinksMissingRel": [],
+      "overflow": 0,
+      "headingSkips": [],
+      "landmarks": {
+        "banner": 2,
+        "nav": 3,
+        "main": 1,
+        "contentinfo": 1
+      },
+      "unlabelledButtons": 0,
+      "unlabelledInputs": 0,
+      "textLen": 5068
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/manifesto",
+      "status": 308,
+      "location": "/about"
+    },
+    {
+      "from": "/labs",
+      "status": 308,
+      "location": "/playground"
+    },
+    {
+      "from": "/projects",
+      "status": 308,
+      "location": "/work"
+    },
+    {
+      "from": "/cv",
+      "status": 308,
+      "location": "/resume"
+    }
+  ],
+  "specialRoutes": [
+    {
+      "url": "/definitely-missing",
+      "status": 404,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain"
+    },
+    {
+      "url": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml"
+    },
+    {
+      "url": "/manifest.webmanifest",
+      "status": 200,
+      "contentType": "application/manifest+json"
+    },
+    {
+      "url": "/resume.pdf",
+      "status": 200,
+      "contentType": "application/pdf"
+    },
+    {
+      "url": "/icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "/apple-icon",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "/opengraph-image",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "/twitter-image",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "/work/shynr/opengraph-image",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "/api/analytics",
+      "status": 200,
+      "contentType": "application/json"
+    },
+    {
+      "url": "/api/contact",
+      "status": 405,
+      "contentType": "application/json"
+    }
+  ],
+  "responsive": [
+    {
+      "viewport": "mobile-320x568",
+      "width": 320,
+      "height": 568,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "mobile-360x800",
+      "width": 360,
+      "height": 800,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "mobile-375x812",
+      "width": 375,
+      "height": 812,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "mobile-390x844",
+      "width": 390,
+      "height": 844,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "mobile-430x932",
+      "width": 430,
+      "height": 932,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What are his project roles and owne",
+              "w": 325,
+              "h": 34
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "mobile-landscape-568x320",
+      "width": 568,
+      "height": 320,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 64,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "mobile-landscape-844x390",
+      "width": 844,
+      "height": 390,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What are his project roles and owne",
+              "w": 325,
+              "h": 34
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "tablet-768x1024",
+      "width": 768,
+      "height": 1024,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "tablet-820x1180",
+      "width": 820,
+      "height": 1180,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What are his project roles and owne",
+              "w": 325,
+              "h": 34
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "github.com/shivamsinghsp",
+              "w": 173,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "www.linkedin.com/in/shivam2105-",
+              "w": 223,
+              "h": 16
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "laptop-1024x768",
+      "width": 1024,
+      "height": 768,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "Summary",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Experience",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Projects",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Skills",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Education",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Achievements",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "laptop-1280x800",
+      "width": 1280,
+      "height": 800,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What are his project roles and owne",
+              "w": 325,
+              "h": 34
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "Summary",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Experience",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Projects",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Skills",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Education",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Achievements",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "laptop-1366x768",
+      "width": 1366,
+      "height": 768,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "Summary",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Experience",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Projects",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Skills",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Education",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Achievements",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "desktop-1440x900",
+      "width": 1440,
+      "height": 900,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What are his project roles and owne",
+              "w": 325,
+              "h": 34
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 104,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 161,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 125,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 139,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 189,
+              "h": 36
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 118,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "Summary",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Experience",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Projects",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Skills",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Education",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Achievements",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "desktop-1600x900",
+      "width": 1600,
+      "height": 900,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "Summary",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Experience",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Projects",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Skills",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Education",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Achievements",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": "desktop-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "routes": [
+        {
+          "route": "/",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "👋 say hi",
+              "w": 87,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "SEARCH",
+              "w": 79,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What is his primary tech stack?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What did he build with MongoDB?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Which project used geofencing?",
+              "w": 246,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What automated systems has he built",
+              "w": 289,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What was his QA role on PLEDGE?",
+              "w": 253,
+              "h": 34
+            },
+            {
+              "tag": "BUTTON",
+              "label": "What are his project roles and owne",
+              "w": 325,
+              "h": 34
+            }
+          ]
+        },
+        {
+          "route": "/work",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/work/shynr",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "01Overview",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "02Outcomes",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "03Job portal & ATS",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "04Auth & RBAC",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "05Internal HRMS",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "06Geofenced attendance",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "A",
+              "label": "07Challenges",
+              "w": 176,
+              "h": 32
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/playground",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/contact",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "BUTTON",
+              "label": "Copy email address",
+              "w": 75,
+              "h": 36
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Say hi — open the intro poster",
+              "w": 193,
+              "h": 32
+            }
+          ]
+        },
+        {
+          "route": "/resume",
+          "overflow": 0,
+          "headerOverflow": 0,
+          "headerHeight": 72,
+          "smallTargets": [
+            {
+              "tag": "A",
+              "label": "Summary",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Experience",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Projects",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Skills",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Education",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "Achievements",
+              "w": 224,
+              "h": 28
+            },
+            {
+              "tag": "A",
+              "label": "shivamsinghabc439@gmail.com",
+              "w": 194,
+              "h": 16
+            },
+            {
+              "tag": "A",
+              "label": "myportfolio-gilt-xi-63.vercel.app",
+              "w": 238,
+              "h": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "a11y": [],
+  "performance": [
+    {
+      "profile": "desktop-1440x900",
+      "route": "/",
+      "runs": [
+        {
+          "ttfb": 11,
+          "domInteractive": 357,
+          "loadEvent": 649,
+          "fcp": 360,
+          "lcp": 360,
+          "cls": 0.0028,
+          "scriptCount": 18,
+          "totalTransferKB": 400
+        },
+        {
+          "ttfb": 11,
+          "domInteractive": 346,
+          "loadEvent": 711,
+          "fcp": 380,
+          "lcp": 380,
+          "cls": 0.0015,
+          "scriptCount": 14,
+          "totalTransferKB": 367
+        },
+        {
+          "ttfb": 12,
+          "domInteractive": 351,
+          "loadEvent": 675,
+          "fcp": 376,
+          "lcp": 376,
+          "cls": 0.0016,
+          "scriptCount": 14,
+          "totalTransferKB": 367
+        }
+      ],
+      "median": {
+        "ttfb": 11,
+        "fcp": 376,
+        "lcp": 376,
+        "cls": 0.0016,
+        "loadEvent": 675,
+        "scriptCount": 14,
+        "totalTransferKB": 367
+      }
+    },
+    {
+      "profile": "desktop-1440x900",
+      "route": "/work/shynr",
+      "runs": [
+        {
+          "ttfb": 12,
+          "domInteractive": 253,
+          "loadEvent": 469,
+          "fcp": 264,
+          "lcp": 264,
+          "cls": 0.0067,
+          "scriptCount": 19,
+          "totalTransferKB": 442
+        },
+        {
+          "ttfb": 14,
+          "domInteractive": 283,
+          "loadEvent": 582,
+          "fcp": 236,
+          "lcp": 236,
+          "cls": 0.0067,
+          "scriptCount": 19,
+          "totalTransferKB": 442
+        },
+        {
+          "ttfb": 12,
+          "domInteractive": 255,
+          "loadEvent": 543,
+          "fcp": 284,
+          "lcp": 284,
+          "cls": 0.0067,
+          "scriptCount": 19,
+          "totalTransferKB": 442
+        }
+      ],
+      "median": {
+        "ttfb": 12,
+        "fcp": 264,
+        "lcp": 264,
+        "cls": 0.0067,
+        "loadEvent": 543,
+        "scriptCount": 19,
+        "totalTransferKB": 442
+      }
+    },
+    {
+      "profile": "desktop-1440x900",
+      "route": "/playground",
+      "runs": [
+        {
+          "ttfb": 10,
+          "domInteractive": 79,
+          "loadEvent": 472,
+          "fcp": 316,
+          "lcp": 316,
+          "cls": 0.0011,
+          "scriptCount": 20,
+          "totalTransferKB": 391
+        },
+        {
+          "ttfb": 9,
+          "domInteractive": 77,
+          "loadEvent": 432,
+          "fcp": 264,
+          "lcp": 264,
+          "cls": 0.0011,
+          "scriptCount": 20,
+          "totalTransferKB": 391
+        },
+        {
+          "ttfb": 9,
+          "domInteractive": 245,
+          "loadEvent": 513,
+          "fcp": 268,
+          "lcp": 268,
+          "cls": 0.0011,
+          "scriptCount": 20,
+          "totalTransferKB": 391
+        }
+      ],
+      "median": {
+        "ttfb": 9,
+        "fcp": 268,
+        "lcp": 268,
+        "cls": 0.0011,
+        "loadEvent": 472,
+        "scriptCount": 20,
+        "totalTransferKB": 391
+      }
+    },
+    {
+      "profile": "mobile-390x844",
+      "route": "/",
+      "runs": [
+        {
+          "ttfb": 11,
+          "domInteractive": 456,
+          "loadEvent": 664,
+          "fcp": 368,
+          "lcp": 368,
+          "cls": 0,
+          "scriptCount": 18,
+          "totalTransferKB": 406
+        },
+        {
+          "ttfb": 11,
+          "domInteractive": 338,
+          "loadEvent": 653,
+          "fcp": 368,
+          "lcp": 368,
+          "cls": 0.0595,
+          "scriptCount": 18,
+          "totalTransferKB": 406
+        },
+        {
+          "ttfb": 11,
+          "domInteractive": 352,
+          "loadEvent": 806,
+          "fcp": 304,
+          "lcp": 304,
+          "cls": 0,
+          "scriptCount": 18,
+          "totalTransferKB": 406
+        }
+      ],
+      "median": {
+        "ttfb": 11,
+        "fcp": 368,
+        "lcp": 368,
+        "cls": 0,
+        "loadEvent": 664,
+        "scriptCount": 18,
+        "totalTransferKB": 406
+      }
+    },
+    {
+      "profile": "mobile-390x844",
+      "route": "/work/shynr",
+      "runs": [
+        {
+          "ttfb": 13,
+          "domInteractive": 243,
+          "loadEvent": 415,
+          "fcp": 196,
+          "lcp": 196,
+          "cls": 0,
+          "scriptCount": 19,
+          "totalTransferKB": 401
+        },
+        {
+          "ttfb": 11,
+          "domInteractive": 233,
+          "loadEvent": 421,
+          "fcp": 240,
+          "lcp": 240,
+          "cls": 0,
+          "scriptCount": 19,
+          "totalTransferKB": 401
+        },
+        {
+          "ttfb": 11,
+          "domInteractive": 253,
+          "loadEvent": 494,
+          "fcp": 268,
+          "lcp": 268,
+          "cls": 0,
+          "scriptCount": 19,
+          "totalTransferKB": 401
+        }
+      ],
+      "median": {
+        "ttfb": 11,
+        "fcp": 240,
+        "lcp": 240,
+        "cls": 0,
+        "loadEvent": 421,
+        "scriptCount": 19,
+        "totalTransferKB": 401
+      }
+    },
+    {
+      "profile": "mobile-390x844",
+      "route": "/playground",
+      "runs": [
+        {
+          "ttfb": 9,
+          "domInteractive": 235,
+          "loadEvent": 453,
+          "fcp": 256,
+          "lcp": 256,
+          "cls": 0,
+          "scriptCount": 20,
+          "totalTransferKB": 391
+        },
+        {
+          "ttfb": 8,
+          "domInteractive": 223,
+          "loadEvent": 447,
+          "fcp": 240,
+          "lcp": 240,
+          "cls": 0,
+          "scriptCount": 20,
+          "totalTransferKB": 391
+        },
+        {
+          "ttfb": 9,
+          "domInteractive": 237,
+          "loadEvent": 457,
+          "fcp": 256,
+          "lcp": 256,
+          "cls": 0,
+          "scriptCount": 20,
+          "totalTransferKB": 391
+        }
+      ],
+      "median": {
+        "ttfb": 9,
+        "fcp": 256,
+        "lcp": 256,
+        "cls": 0,
+        "loadEvent": 453,
+        "scriptCount": 20,
+        "totalTransferKB": 391
+      }
+    }
+  ],
+  "interactive": [
+    {
+      "feature": "WorkAssistant",
+      "emptySubmitDisabled": true,
+      "xssExecuted": false,
+      "handledUnknownGracefully": false
+    },
+    {
+      "feature": "Playground",
+      "geoOut": false,
+      "geoEdge": false,
+      "geoCenter": false,
+      "rbacCounts": [
+        "Super Admin (100) can perform 8 of 8 actions",
+        "Sub Admin (50) can perform 6 of 8 actions",
+        "Employee (20) can perform 4 of 8 actions",
+        "User (10) can perform 2 of 8 actions"
+      ],
+      "atsMoved": true,
+      "qaBlocked": true,
+      "qaPassed": false,
+      "rateLimiterBlockedAt6": true
+    },
+    {
+      "feature": "ContactForm (mocked)",
+      "contactSuccess": true
+    }
+  ]
+}

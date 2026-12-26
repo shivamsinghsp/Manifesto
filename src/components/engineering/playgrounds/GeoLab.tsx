@@ -52,6 +52,9 @@ export function GeoLab() {
   const mount = useLazyMount(inView, 2500)
   const reduced = useReducedMotion()
   const [tier, setTier] = useState<PerfTier>("mid")
+  const [contextLost, setContextLost] = useState(false)
+  const handleContextLost = useCallback(() => setContextLost(true), [])
+  const handleContextRestored = useCallback(() => setContextLost(false), [])
   useEffect(() => setTier(getPerfTier()), [])
 
   const userLatLon = fromLocalMeters(user.x, user.y, OFFICE)
@@ -119,11 +122,13 @@ export function GeoLab() {
   const [announce, setAnnounce] = useState("")
   useEffect(() => setAnnounce(`${meta.label}. ${meta.note}`), [meta.label, meta.note])
 
-  if (mount === "unsupported") {
+  if (mount === "unsupported" || contextLost) {
     return (
       <div>
         <p className="mb-4 font-mono text-xs text-text-tertiary">
-          3D view unavailable on this device — showing the 2D model.
+          {contextLost
+            ? "3D WebGL context was interrupted — using the interactive 2D model."
+            : "3D view unavailable on this device — showing the 2D model."}
         </p>
         <GeofencingLab />
       </div>
@@ -164,6 +169,8 @@ export function GeoLab() {
                 reduced={reduced}
                 active={active}
                 tier={tier}
+                onContextLost={handleContextLost}
+                onContextRestored={handleContextRestored}
               />
             </CanvasErrorBoundary>
           ) : (

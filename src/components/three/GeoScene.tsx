@@ -18,6 +18,7 @@ import type { GeofenceStatus } from "@/lib/geo"
 import { dprFor, type PerfTier } from "@/lib/device"
 import { useScenePalette, type ScenePalette } from "./palette"
 import { createGlowTexture } from "./textures"
+import { WebGLContextMonitor } from "./WebGLContextMonitor"
 
 /** 1 world unit = 10 metres. Ground plane: x = east, -z = north. */
 export const M_PER_UNIT = 10
@@ -39,6 +40,8 @@ export interface GeoSceneProps {
   reduced: boolean
   active: boolean
   tier: PerfTier
+  onContextLost?: () => void
+  onContextRestored?: () => void
 }
 
 /** drei <Html> needs an explicit portal target; without it the first overlay can mount before the canvas parent exists. */
@@ -233,6 +236,9 @@ function GeoWorld({
   }, [])
   useEffect(() => {
     gl.domElement.style.cursor = dragging ? "grabbing" : ""
+    return () => {
+      gl.domElement.style.cursor = ""
+    }
   }, [dragging, gl])
 
   const startDrag = (kind: "user" | "radius") => (e: ThreeEvent<PointerEvent>) => {
@@ -409,7 +415,12 @@ function GeoWorld({
   )
 }
 
-export default function GeoScene({ active, ...props }: GeoSceneProps) {
+export default function GeoScene({
+  active,
+  onContextLost,
+  onContextRestored,
+  ...props
+}: GeoSceneProps) {
   const portal = useRef<HTMLDivElement | null>(null)
   return (
     <div ref={portal} className="relative h-full w-full">
@@ -421,6 +432,9 @@ export default function GeoScene({ active, ...props }: GeoSceneProps) {
           gl={{ antialias: props.tier !== "low", powerPreference: "high-performance" }}
           style={{ touchAction: "pan-y" }}
         >
+          {onContextLost && (
+            <WebGLContextMonitor onLost={onContextLost} onRestored={onContextRestored} />
+          )}
           <PortalCtx.Provider value={portal}>
             <GeoWorld {...props} />
           </PortalCtx.Provider>

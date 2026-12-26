@@ -70,7 +70,7 @@ export function SectionNav({ sections }: { sections: NavSection[] }) {
               onClick={go(s.id)}
               aria-current={s.on ? "location" : undefined}
               className={cn(
-                "inline-flex min-h-[36px] shrink-0 items-center gap-1.5 rounded-full border px-3 font-mono text-[11px] uppercase tracking-wider transition-colors",
+                "inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full border px-3 font-mono text-[11px] uppercase tracking-wider transition-colors",
                 s.on
                   ? "border-accent/50 bg-accent/10 text-accent-hover"
                   : "border-border text-text-secondary"

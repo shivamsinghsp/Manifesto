@@ -7,6 +7,7 @@ import { skillGroups, type SkillGroup } from "@/content/skills"
 import { dprFor, type PerfTier } from "@/lib/device"
 import { createGlowTexture, createLabelTexture, cssFontFamily } from "./textures"
 import { cssColor, useScenePalette } from "./palette"
+import { WebGLContextMonitor } from "./WebGLContextMonitor"
 
 type GroupId = SkillGroup["id"]
 
@@ -224,12 +225,16 @@ export default function SkillsScene({
   active,
   tier,
   dark: propDark,
+  onContextLost,
+  onContextRestored,
 }: {
   selected: GroupId | null
   reduced: boolean
   active: boolean
   tier: PerfTier
   dark?: boolean
+  onContextLost?: () => void
+  onContextRestored?: () => void
 }) {
   const pal = useScenePalette(propDark)
   const dark = typeof propDark === "boolean" ? propDark : pal.dark
@@ -241,6 +246,9 @@ export default function SkillsScene({
       gl={{ antialias: tier !== "low", alpha: true }}
       style={{ touchAction: "pan-y", cursor: "grab" }}
     >
+      {onContextLost && (
+        <WebGLContextMonitor onLost={onContextLost} onRestored={onContextRestored} />
+      )}
       <Cluster selected={selected} reduced={reduced} dark={dark} />
     </Canvas>
   )

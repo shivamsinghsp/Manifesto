@@ -2,23 +2,17 @@
 
 import React, { useState, useRef, useEffect, useCallback } from "react"
 import NextLink from "next/link"
-import { haversineDistance } from "@/lib/haversine"
+import { classifyGeofence, fromLocalMeters, haversineMeters } from "@/lib/geo"
 import { cn } from "@/lib/utils"
 import { ShieldCheck, ShieldAlert, AlertTriangle, Crosshair, Play, Pause, Info } from "lucide-react"
+
+const OFFICE_COORDS = { lat: 26.4499, lon: 80.3319 }
 
 export function GeofencingLab() {
   // Center is Kanpur coordinates, scaled to internal SVG system (0-100)
   const COMPANY_X = 50
   const COMPANY_Y = 50
-  const OFFICE_LAT = 26.4499
-  const OFFICE_LON = 80.3319
   const METERS_PER_UNIT = 10 // 1 SVG unit = 10 meters
-
-  // Geodesic constant calculation for Kanpur's exact latitude
-  // 1 degree latitude = (6371e3 * Math.PI) / 180 ≈ 111195m
-  // 1 degree longitude = 111195 * cos(lat) ≈ 99552m
-  const METERS_PER_DEG_LAT = (6371e3 * Math.PI) / 180
-  const METERS_PER_DEG_LON = METERS_PER_DEG_LAT * Math.cos((OFFICE_LAT * Math.PI) / 180)
 
   const [radiusMeters, setRadiusMeters] = useState(100)
   const [userX, setUserX] = useState(62)
@@ -30,42 +24,14 @@ export function GeofencingLab() {
   const containerRef = useRef<HTMLDivElement>(null)
   const walkAngleRef = useRef(0)
 
-  // Converts SVG units (0-100) to precise Kanpur coordinates
-  const getSimulatedCoordinates = useCallback(
-    (x: number, y: number) => {
-      const dxMeters = (x - COMPANY_X) * METERS_PER_UNIT
-      const dyMeters = (COMPANY_Y - y) * METERS_PER_UNIT // Y is inverted in SVG (down = South)
-
-      const lat = OFFICE_LAT + dyMeters / METERS_PER_DEG_LAT
-      const lon = OFFICE_LON + dxMeters / METERS_PER_DEG_LON
-
-      return { lat, lon }
-    },
-    [METERS_PER_DEG_LAT, METERS_PER_DEG_LON]
+  const userCoords = fromLocalMeters(
+    (userX - COMPANY_X) * METERS_PER_UNIT,
+    (COMPANY_Y - userY) * METERS_PER_UNIT,
+    OFFICE_COORDS
   )
 
-  const companyCoords = getSimulatedCoordinates(COMPANY_X, COMPANY_Y)
-  const userCoords = getSimulatedCoordinates(userX, userY)
-
-  const distance = haversineDistance(
-    companyCoords.lat,
-    companyCoords.lon,
-    userCoords.lat,
-    userCoords.lon
-  )
-
-  // 3-tier Geofence Validation Model:
-  // 1. in_range: Safely within boundary
-  // 2. near_edge: Within ~18% or 20m of boundary (caution zone for GPS jitter)
-  // 3. outside: Completely past configured radius
-  const isOutside = distance > radiusMeters
-  const isNearEdge =
-    !isOutside && (distance >= radiusMeters * 0.82 || radiusMeters - distance <= 20)
-  const status: "in_range" | "near_edge" | "outside" = isOutside
-    ? "outside"
-    : isNearEdge
-      ? "near_edge"
-      : "in_range"
+  const distance = Math.round(haversineMeters(OFFICE_COORDS, userCoords))
+  const status = classifyGeofence(distance, radiusMeters)
 
   const delta = distance - radiusMeters
   const marginInside = radiusMeters - distance
@@ -125,12 +91,23 @@ export function GeofencingLab() {
 
   // Keyboard accessibility
   const handleKeyDown = (e: React.KeyboardEvent) => {
-    setIsSimulatingWalk(false)
-    const step = 2
+    const step = e.shiftKey ? 5 : 2
+    if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) {
+      e.preventDefault()
+      setIsSimulatingWalk(false)
+    }
     if (e.key === "ArrowUp") setUserY((prev) => Math.max(6, prev - step))
     if (e.key === "ArrowDown") setUserY((prev) => Math.min(94, prev + step))
     if (e.key === "ArrowLeft") setUserX((prev) => Math.max(6, prev - step))
     if (e.key === "ArrowRight") setUserX((prev) => Math.min(94, prev + step))
+    if (e.key === "Home") {
+      setUserX(COMPANY_X)
+      setUserY(COMPANY_Y)
+    }
+    if (e.key === "End") {
+      setUserX(92)
+      setUserY(50)
+    }
   }
 
   // Adaptive presets dynamically sized according to current radiusMeters
@@ -281,8 +258,7 @@ export function GeofencingLab() {
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
-          className="relative flex min-h-[420px] cursor-crosshair touch-none select-none flex-col items-center justify-center overflow-hidden border-b border-border-muted bg-[var(--dg-bg)] p-4 outline-none sm:p-6 md:p-8 lg:col-span-7 lg:border-b-0 lg:border-r"
-          style={{ outline: "none" }}
+          className="relative flex min-h-[340px] cursor-crosshair touch-none select-none flex-col items-center justify-center overflow-hidden border-b border-border-muted bg-[var(--dg-bg)] p-4 sm:min-h-[420px] sm:p-6 md:p-8 lg:col-span-7 lg:border-b-0 lg:border-r"
         >
           {/* Ambient Radar Glow */}
           <div
@@ -488,19 +464,35 @@ export function GeofencingLab() {
               </text>
             </g>
 
-            {/* User Draggable Marker: Sleek, compact, with NO focus box */}
+            {/* User Draggable Marker */}
             <g
               transform={`translate(${userX}, ${userY})`}
-              className="cursor-grab select-none outline-none focus:outline-none focus-visible:outline-none active:cursor-grabbing"
-              style={{ outline: "none", WebkitTapHighlightColor: "transparent" }}
+              className="group/pin cursor-grab select-none rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent active:cursor-grabbing"
+              style={{ WebkitTapHighlightColor: "transparent" }}
               onKeyDown={handleKeyDown}
               tabIndex={0}
               role="slider"
               aria-valuenow={distance}
               aria-valuemin={0}
               aria-valuemax={500}
-              aria-label="User position marker"
+              aria-valuetext={`${distance} metres, ${
+                status === "in_range"
+                  ? "inside geofence"
+                  : status === "near_edge"
+                    ? "near boundary"
+                    : "outside geofence"
+              }`}
+              aria-label="User position marker. Use arrow keys to move, Home to center."
             >
+              {/* Crisp SVG keyboard focus indicator */}
+              <circle
+                r="3.8"
+                fill="none"
+                stroke="var(--dg-accent)"
+                strokeWidth="0.5"
+                strokeDasharray="1 0.8"
+                className="pointer-events-none opacity-0 transition-opacity group-focus-visible/pin:opacity-100"
+              />
               {/* Invisible touch/grab area for effortless pointer interaction */}
               <circle r="6" fill="transparent" />
 
@@ -573,49 +565,53 @@ export function GeofencingLab() {
               type="button"
               onClick={() => handlePresetByType("center")}
               className={cn(
-                "rounded border px-2 py-0.5 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
                 distance < 10
                   ? "border-text-tertiary bg-text/20 font-medium text-text"
                   : "border-border bg-chip text-text-secondary hover:bg-text/10 hover:text-text"
               )}
             >
-              🏢 Center (0m)
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-text" />
+              Center (0m)
             </button>
             <button
               type="button"
               onClick={() => handlePresetByType("in_range")}
               className={cn(
-                "rounded border px-2 py-0.5 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
                 status === "in_range" && distance >= 10
                   ? "border-accent bg-accent/20 font-medium text-accent-text"
                   : "border-accent/20 bg-accent/5 text-accent-text/90 hover:bg-accent/15"
               )}
             >
-              🟢 In Range ({Math.round(radiusMeters * 0.5)}m)
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-accent" />
+              In Range ({Math.round(radiusMeters * 0.5)}m)
             </button>
             <button
               type="button"
               onClick={() => handlePresetByType("near_edge")}
               className={cn(
-                "rounded border px-2 py-0.5 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
                 status === "near_edge"
                   ? "border-warning bg-warning/20 font-medium text-warning"
                   : "border-warning/20 bg-warning/5 text-warning/90 hover:bg-warning/15"
               )}
             >
-              🟡 Near Edge ({Math.round(radiusMeters * 0.92)}m)
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-warning" />
+              Near Edge ({Math.round(radiusMeters * 0.92)}m)
             </button>
             <button
               type="button"
               onClick={() => handlePresetByType("outside")}
               className={cn(
-                "rounded border px-2 py-0.5 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
                 status === "outside"
                   ? "border-error bg-error/20 font-medium text-error"
                   : "border-error/20 bg-error/5 text-error/90 hover:bg-error/15"
               )}
             >
-              🔴 Outside ({Math.min(420, Math.round(radiusMeters * 1.35))}m)
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-error" />
+              Outside ({Math.min(420, Math.round(radiusMeters * 1.35))}m)
             </button>
           </div>
         </div>

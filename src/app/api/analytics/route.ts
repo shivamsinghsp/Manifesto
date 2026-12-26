@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server"
 import { getWebAnalyticsStats } from "@/lib/analytics"
+import { rateLimit } from "@/lib/rate-limit"
+import { clientIp } from "@/lib/request"
 
 export const runtime = "nodejs"
 export const dynamic = "force-dynamic"
@@ -21,6 +23,17 @@ function parseDays(raw: string | null): number {
  * environments degrade gracefully without browser console network errors.
  */
 export async function GET(request: Request) {
+  const limited = rateLimit(`analytics:${clientIp(request)}`, 60, 60_000)
+  if (!limited.ok) {
+    return NextResponse.json(
+      { ok: false, configured: true, error: "Too many requests." },
+      {
+        status: 429,
+        headers: { "Retry-After": String(limited.retryAfterSec), "Cache-Control": "no-store" },
+      }
+    )
+  }
+
   const { searchParams } = new URL(request.url)
   const days = parseDays(searchParams.get("days"))
   const result = await getWebAnalyticsStats(days)

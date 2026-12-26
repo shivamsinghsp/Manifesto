@@ -29,9 +29,12 @@ export function AtsBoard() {
   const [dragId, setDragId] = useState<string | null>(null)
 
   const move = (id: string, to: Stage) => {
-    setCards((cs) => cs.map((c) => (c.id === id ? { ...c, stage: to } : c)))
-    const c = cards.find((x) => x.id === id)
-    if (c && c.stage !== to) setLog(`${c.name}: ${c.stage} → ${to} · status email queued (model)`)
+    setCards((cs) => {
+      const target = cs.find((x) => x.id === id)
+      if (!target || target.stage === to) return cs
+      setLog(`${target.name}: ${target.stage} → ${to} · status email queued (model)`)
+      return cs.map((c) => (c.id === id ? { ...c, stage: to } : c))
+    })
   }
 
   return (
