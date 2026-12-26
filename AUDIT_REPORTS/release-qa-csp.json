@@ -1,0 +1,168 @@
+{
+  "headersByRoute": {
+    "/": {
+      "cspReportOnly": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+      "cspEnforcing": null,
+      "xContentTypeOptions": "nosniff",
+      "xFrameOptions": "DENY",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "hsts": "max-age=63072000; includeSubDomains; preload",
+      "permissionsPolicy": "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+      "xPoweredBy": null
+    },
+    "/work/shynr": {
+      "cspReportOnly": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+      "cspEnforcing": null,
+      "xContentTypeOptions": "nosniff",
+      "xFrameOptions": "DENY",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "hsts": "max-age=63072000; includeSubDomains; preload",
+      "permissionsPolicy": "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+      "xPoweredBy": null
+    },
+    "/playground": {
+      "cspReportOnly": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+      "cspEnforcing": null,
+      "xContentTypeOptions": "nosniff",
+      "xFrameOptions": "DENY",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "hsts": "max-age=63072000; includeSubDomains; preload",
+      "permissionsPolicy": "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+      "xPoweredBy": null
+    },
+    "/contact": {
+      "cspReportOnly": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+      "cspEnforcing": null,
+      "xContentTypeOptions": "nosniff",
+      "xFrameOptions": "DENY",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "hsts": "max-age=63072000; includeSubDomains; preload",
+      "permissionsPolicy": "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+      "xPoweredBy": null
+    },
+    "/resume": {
+      "cspReportOnly": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+      "cspEnforcing": null,
+      "xContentTypeOptions": "nosniff",
+      "xFrameOptions": "DENY",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "hsts": "max-age=63072000; includeSubDomains; preload",
+      "permissionsPolicy": "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+      "xPoweredBy": null
+    }
+  },
+  "violations": [
+    {
+      "route": "/",
+      "violatedDirective": "script-src",
+      "effectiveDirective": "script-src",
+      "blockedURI": "eval",
+      "sourceFile": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+      "lineNumber": 1,
+      "columnNumber": 2211,
+      "sample": "",
+      "disposition": "report"
+    },
+    {
+      "route": "/work/shynr",
+      "violatedDirective": "script-src",
+      "effectiveDirective": "script-src",
+      "blockedURI": "eval",
+      "sourceFile": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+      "lineNumber": 1,
+      "columnNumber": 2211,
+      "sample": "",
+      "disposition": "report"
+    },
+    {
+      "route": "/playground",
+      "violatedDirective": "script-src",
+      "effectiveDirective": "script-src",
+      "blockedURI": "eval",
+      "sourceFile": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+      "lineNumber": 1,
+      "columnNumber": 2211,
+      "sample": "",
+      "disposition": "report"
+    },
+    {
+      "route": "/contact",
+      "violatedDirective": "script-src",
+      "effectiveDirective": "script-src",
+      "blockedURI": "eval",
+      "sourceFile": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+      "lineNumber": 1,
+      "columnNumber": 2211,
+      "sample": "",
+      "disposition": "report"
+    },
+    {
+      "route": "/resume",
+      "violatedDirective": "script-src",
+      "effectiveDirective": "script-src",
+      "blockedURI": "eval",
+      "sourceFile": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+      "lineNumber": 1,
+      "columnNumber": 2211,
+      "sample": "",
+      "disposition": "report"
+    }
+  ],
+  "consoleMsgs": [
+    {
+      "type": "info",
+      "text": "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: \"script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com\".\n The policy is report-only, so the violation has been logged but no further action has been taken.",
+      "loc": {
+        "url": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    },
+    {
+      "type": "info",
+      "text": "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: \"script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com\".\n The policy is report-only, so the violation has been logged but no further action has been taken.",
+      "loc": {
+        "url": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    },
+    {
+      "type": "info",
+      "text": "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: \"script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com\".\n The policy is report-only, so the violation has been logged but no further action has been taken.",
+      "loc": {
+        "url": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    },
+    {
+      "type": "info",
+      "text": "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: \"script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com\".\n The policy is report-only, so the violation has been logged but no further action has been taken.",
+      "loc": {
+        "url": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    },
+    {
+      "type": "info",
+      "text": "Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: \"script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com\".\n The policy is report-only, so the violation has been logged but no further action has been taken.",
+      "loc": {
+        "url": "http://127.0.0.1:3125/_next/static/chunks/8328-286f28b4e0bd9e6b.js",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    }
+  ]
+}

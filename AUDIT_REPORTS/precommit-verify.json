@@ -1,0 +1,68 @@
+{
+  "matrix": [
+    {
+      "viewport": "320x568",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "375x812",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "390x844",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "430x932",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "768x1024",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "1024x768",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+        "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+      ]
+    },
+    {
+      "viewport": "1280x800",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "1440x900",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "routesTested": 12,
+      "maxOverflow": 0,
+      "errors": []
+    }
+  ],
+  "webglRecovery": {
+    "initialCanvas": 0,
+    "fallbackTriggered": false,
+    "extraErrs": []
+  }
+}

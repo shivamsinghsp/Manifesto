@@ -1,0 +1,256 @@
+{
+  "fontsLoaded": [
+    {
+      "family": "geistSans",
+      "weight": "100 900",
+      "style": "normal"
+    },
+    {
+      "family": "geistSans",
+      "weight": "100 900",
+      "style": "italic"
+    },
+    {
+      "family": "geistSans Fallback",
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "family": "geistMono",
+      "weight": "100 900",
+      "style": "normal"
+    },
+    {
+      "family": "geistMono Fallback",
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "typographySampleDesktop": {
+    "h1": {
+      "fontFamily": "geistSans, \"geistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "81.6px",
+      "fontWeight": "600",
+      "lineHeight": "83.232px",
+      "letterSpacing": "-3.264px",
+      "color": "rgb(21, 20, 18)"
+    },
+    "h2": {
+      "fontFamily": "geistSans, \"geistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "51.68px",
+      "fontWeight": "600",
+      "lineHeight": "55.8144px",
+      "letterSpacing": "-1.5504px",
+      "color": "rgb(21, 20, 18)"
+    },
+    "body": {
+      "fontFamily": "geistSans, \"geistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "25.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(21, 20, 18)"
+    },
+    "heroBody": {
+      "fontFamily": "geistSans, \"geistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "30.24px",
+      "letterSpacing": "normal",
+      "color": "rgb(72, 69, 63)"
+    },
+    "monoLabel": {
+      "fontFamily": "geistMono, \"geistMono Fallback\", ui-monospace, SFMono-Regular, monospace, ui-monospace, SFMono-Regular, monospace",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "lineHeight": "16.8px",
+      "letterSpacing": "0.96px",
+      "color": "rgb(104, 100, 92)"
+    },
+    "headerLogo": {
+      "fontFamily": "geistSans, \"geistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "lineHeight": "20px",
+      "letterSpacing": "0.84px",
+      "color": "rgb(21, 20, 18)"
+    },
+    "primaryBtn": {
+      "fontFamily": "geistSans, \"geistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "20px",
+      "letterSpacing": "-0.14px",
+      "color": "rgb(255, 255, 255)"
+    }
+  },
+  "typographySampleMobile390": {
+    "h1": {
+      "fontSize": "40px",
+      "lineHeight": "40.8px",
+      "letterSpacing": "-1.6px"
+    },
+    "h2": {
+      "fontSize": "30.4px",
+      "lineHeight": "32.832px",
+      "letterSpacing": "-0.912px"
+    },
+    "body": {
+      "fontSize": "16.14px",
+      "lineHeight": "27.1152px",
+      "letterSpacing": "normal"
+    }
+  },
+  "keyboardChecks": {
+    "skipFocused": "Skip to content",
+    "paletteOpen": true,
+    "paletteClosed": true
+  },
+  "themeChecks": {
+    "light": {
+      "dataTheme": "light",
+      "errors": []
+    },
+    "dark": {
+      "dataTheme": "dark",
+      "errors": []
+    }
+  },
+  "viewports": [
+    {
+      "viewport": "320x568",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "375x812",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "390x844",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "430x932",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "768x1024",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "1024x768",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "1280x800",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "1440x900",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "maxOverflow": 0,
+      "overflows": {
+        "/": 0,
+        "/work": 0,
+        "/work/shynr": 0,
+        "/experience": 0,
+        "/about": 0,
+        "/playground": 0,
+        "/contact": 0,
+        "/resume": 0
+      },
+      "errors": []
+    }
+  ]
+}

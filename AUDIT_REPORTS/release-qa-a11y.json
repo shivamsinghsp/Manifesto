@@ -1,0 +1,445 @@
+{
+  "axeResults": [
+    {
+      "theme": "light",
+      "route": "/",
+      "status": 200,
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/work",
+      "status": 200,
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/work/shynr",
+      "status": 200,
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/work/kanpur-architects-association",
+      "status": 200,
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/work/aao-seekhe",
+      "status": 200,
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/work/sharepoint-knowledge-hub",
+      "status": 200,
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/work/pledge-portal-qa",
+      "status": 200,
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/experience",
+      "status": 200,
+      "violations": [],
+      "passes": 24,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/about",
+      "status": 200,
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/playground",
+      "status": 200,
+      "violations": [],
+      "passes": 29,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/contact",
+      "status": 200,
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "theme": "light",
+      "route": "/resume",
+      "status": 200,
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/",
+      "status": 200,
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/work",
+      "status": 200,
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/work/shynr",
+      "status": 200,
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/work/kanpur-architects-association",
+      "status": 200,
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/work/aao-seekhe",
+      "status": 200,
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/work/sharepoint-knowledge-hub",
+      "status": 200,
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/work/pledge-portal-qa",
+      "status": 200,
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/experience",
+      "status": 200,
+      "violations": [],
+      "passes": 24,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/about",
+      "status": 200,
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/playground",
+      "status": 200,
+      "violations": [],
+      "passes": 29,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/contact",
+      "status": 200,
+      "violations": [],
+      "passes": 27,
+      "incomplete": 1
+    },
+    {
+      "theme": "dark",
+      "route": "/resume",
+      "status": 200,
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    }
+  ],
+  "semantics": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Engineering systems that ship.",
+      "headingJump": false,
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1,
+        "nav": 2
+      }
+    },
+    {
+      "route": "/work",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Selected Work",
+      "headingJump": false,
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1,
+        "nav": 2
+      }
+    },
+    {
+      "route": "/work/shynr",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Shynr — HRMS & Job Portal",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 5
+      }
+    },
+    {
+      "route": "/work/kanpur-architects-association",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Kanpur Architect Association",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 5
+      }
+    },
+    {
+      "route": "/work/aao-seekhe",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "AaoSeekhe",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 5
+      }
+    },
+    {
+      "route": "/work/sharepoint-knowledge-hub",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Enterprise SharePoint Knowledge Hub",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 5
+      }
+    },
+    {
+      "route": "/work/pledge-portal-qa",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "PLEDGE Portal — QA & Verification",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 5
+      }
+    },
+    {
+      "route": "/experience",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Experience",
+      "headingJump": false,
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1,
+        "nav": 2
+      }
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Systems over Symptoms.",
+      "headingJump": false,
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1,
+        "nav": 2
+      }
+    },
+    {
+      "route": "/playground",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Interactive models",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 2
+      }
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Let's build systems.",
+      "headingJump": false,
+      "landmarks": {
+        "header": 1,
+        "main": 1,
+        "footer": 1,
+        "nav": 2
+      }
+    },
+    {
+      "route": "/resume",
+      "status": 200,
+      "h1Count": 1,
+      "h1": "Shivam Singh",
+      "headingJump": false,
+      "landmarks": {
+        "header": 2,
+        "main": 1,
+        "footer": 1,
+        "nav": 3
+      }
+    }
+  ],
+  "interactionChecks": {
+    "skipLink": {
+      "skipText": "Skip to content",
+      "skipOutline": "solid 2px rgb(255, 128, 77)",
+      "afterSkipId": "main",
+      "pass": true
+    },
+    "focusIndicator": {
+      "tag": "A",
+      "text": "01.Work",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "matchesFocusVisible": true
+    },
+    "commandPalette": {
+      "hasDialog": true,
+      "label": "Site menu",
+      "inputFocused": true,
+      "optionCount": 2,
+      "restoredName": null
+    },
+    "contactFormA11y": {
+      "fields": [
+        {
+          "id": "name",
+          "ariaInvalid": "true",
+          "ariaDescribedBy": "name-error",
+          "descText": "Please enter your name."
+        },
+        {
+          "id": "email",
+          "ariaInvalid": "true",
+          "ariaDescribedBy": "email-error",
+          "descText": "Please enter your email address."
+        },
+        {
+          "id": "message",
+          "ariaInvalid": "true",
+          "ariaDescribedBy": "message-error message-count",
+          "descText": "Message must be at least 10 characters. | 0/5000"
+        }
+      ],
+      "activeId": "name"
+    },
+    "routesAndApis": {
+      "redirects": [
+        {
+          "from": "/manifesto",
+          "status": 308,
+          "location": "/about",
+          "expected": "/about"
+        },
+        {
+          "from": "/labs",
+          "status": 308,
+          "location": "/playground",
+          "expected": "/playground"
+        },
+        {
+          "from": "/projects",
+          "status": 308,
+          "location": "/work",
+          "expected": "/work"
+        },
+        {
+          "from": "/cv",
+          "status": 308,
+          "location": "/resume",
+          "expected": "/resume"
+        }
+      ],
+      "resumePdf": {
+        "status": 200,
+        "contentType": "application/pdf",
+        "disposition": "inline; filename=\"Shivam-Singh-Resume.pdf\""
+      },
+      "analytics": {
+        "status": 200,
+        "bodyPreview": "{\"ok\":false,\"configured\":false,\"error\":\"Vercel Analytics API token or Project ID is not configured.\",\"code\":\"MISSING_CREDENTIALS\"}"
+      },
+      "contactHoneypot": {
+        "status": 200,
+        "body": {
+          "success": true
+        }
+      },
+      "contactGet": {
+        "status": 405
+      }
+    }
+  }
+}
