@@ -48,3 +48,8 @@ node_modules/
 
 # design references (never commit)
 design-references/
+
+# bulk local QA screenshot captures (Markdown reports and JSON metrics remain tracked)
+AUDIT_REPORTS/screenshots/ui-refinement/
+AUDIT_REPORTS/screenshots/visual-excellence-before/
+AUDIT_REPORTS/screenshots/visual-excellence-after/
