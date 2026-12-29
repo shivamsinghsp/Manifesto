@@ -20,11 +20,11 @@ export function SectionHeading({ label, title, as: Tag = "h2", action, className
   return (
     <div
       className={cn(
-        "mb-12 grid grid-cols-1 gap-x-8 gap-y-4 border-t border-border pt-5 md:mb-16 lg:grid-cols-12",
+        "mb-10 grid grid-cols-1 gap-x-8 gap-y-4 border-t border-border pt-5 md:mb-12 lg:grid-cols-12",
         className
       )}
     >
-      <p className="text-mono-label flex items-baseline gap-3 text-text-tertiary lg:col-span-3">
+      <p className="text-mono-label flex items-baseline gap-3 text-text-tertiary lg:col-span-3 lg:pt-2">
         {m ? (
           <>
             <span className="text-accent-text">{m[1]}</span>
@@ -35,10 +35,10 @@ export function SectionHeading({ label, title, as: Tag = "h2", action, className
         )}
       </p>
       <div
-        className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4 lg:col-span-9"
+        className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 lg:col-span-9"
         data-reveal
       >
-        <Tag id={id} className="text-display-secondary max-w-[18ch] text-balance">
+        <Tag id={id} className="text-display-secondary max-w-[20ch]">
           {title}
         </Tag>
         {action}

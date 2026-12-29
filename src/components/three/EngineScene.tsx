@@ -399,7 +399,7 @@ export default function EngineScene({
         }}
         className="pointer-events-none absolute left-0 top-0 will-change-transform"
       >
-        <p className="flex -translate-y-1/2 items-center gap-2 whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.14em] text-text-secondary">
+        <p className="flex -translate-y-1/2 items-center gap-2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.1em] text-text-secondary">
           <span aria-hidden="true" className="h-px w-6 bg-accent" />
           {`0${step + 1} ${heroSteps[step].label}`}
         </p>
@@ -413,7 +413,7 @@ export default function EngineScene({
       >
         {cap && (
           <div className="-translate-x-1/2 -translate-y-[calc(100%+14px)] whitespace-nowrap rounded-md border border-border bg-surface px-3 py-2 shadow-md">
-            <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent-text">
+            <p className="font-mono text-xs uppercase tracking-[0.1em] text-accent-text">
               {cap.label}
             </p>
             <p className="mt-0.5 text-xs text-text-secondary">{cap.detail}</p>

@@ -29,38 +29,76 @@ const EASTER_EGG = /^sudo\s+hire\s+shivam$/i
 const itemClass =
   "flex min-h-[44px] cursor-pointer items-center gap-3 rounded-lg px-3 text-sm text-text-secondary outline-none data-[selected=true]:bg-accent/10 data-[selected=true]:text-text"
 const groupClass =
-  "[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[11px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-text-tertiary"
+  "[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-text-tertiary"
 
 /** Ctrl/Cmd+K palette: pages, projects, "Ask Shivam's Work" answers and site actions. */
-export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: boolean }) {
+export default function CommandPalette({
+  defaultOpen = false,
+  initialReturnFocus = null,
+}: {
+  defaultOpen?: boolean
+  initialReturnFocus?: HTMLElement | null
+}) {
   const [open, setOpen] = useState(defaultOpen)
   const [query, setQuery] = useState("")
   const [toast, setToast] = useState<string | null>(null)
   const router = useRouter()
   const reduced = useReducedMotion()
   const { switchTo } = useThemeSwitch()
-  const returnFocus = useRef<HTMLElement | null>(null)
+  const returnFocus = useRef<HTMLElement | null>(initialReturnFocus)
+  const shouldRestoreFocus = useRef(true)
+  const wasOpen = useRef(defaultOpen)
 
-  const show = useCallback(() => {
-    returnFocus.current = document.activeElement as HTMLElement | null
+  const show = useCallback((trigger?: HTMLElement | null) => {
+    const active = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    returnFocus.current = trigger ?? active
+    shouldRestoreFocus.current = true
     setOpen(true)
   }, [])
-  const close = useCallback(() => {
+  const close = useCallback((restoreFocus = true) => {
+    shouldRestoreFocus.current = restoreFocus
     setOpen(false)
     setQuery("")
     setToast(null)
-    returnFocus.current?.focus?.({ preventScroll: true })
   }, [])
+
+  // Restore focus on the next frame after open -> closed so Radix Dialog finishes releasing its focus scope.
+  useEffect(() => {
+    let raf = 0
+    if (wasOpen.current && !open && shouldRestoreFocus.current) {
+      const target = returnFocus.current
+      returnFocus.current = null
+      if (target && target !== document.body && target.isConnected) {
+        raf = requestAnimationFrame(() => {
+          const active = document.activeElement
+          if (
+            target.isConnected &&
+            (!active || active === document.body || active === document.documentElement)
+          ) {
+            target.focus({ preventScroll: true })
+          }
+        })
+      }
+    }
+    wasOpen.current = open
+    return () => {
+      if (raf) cancelAnimationFrame(raf)
+    }
+  }, [open])
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault()
-        if (open) close()
+        if (open) close(true)
         else show()
       }
     }
-    const onOpen = () => show()
+    const onOpen = (e: Event) => {
+      const trigger =
+        e instanceof CustomEvent && e.detail instanceof HTMLElement ? e.detail : null
+      show(trigger)
+    }
     window.addEventListener("keydown", onKey)
     window.addEventListener(OPEN_PALETTE_EVENT, onOpen)
     return () => {
@@ -75,16 +113,18 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
   )
   const egg = EASTER_EGG.test(query.trim())
 
-  const run = (fn: () => void) => () => {
-    fn()
-    close()
-  }
-  const go = (href: string) => run(() => router.push(href))
+  const run =
+    (fn: () => void, restoreFocus = true) =>
+    () => {
+      fn()
+      close(restoreFocus)
+    }
+  const go = (href: string) => run(() => router.push(href), false)
 
   return (
     <Command.Dialog
       open={open}
-      onOpenChange={(o) => (o ? show() : close())}
+      onOpenChange={(o) => (o ? show() : close(true))}
       label="Command palette"
       shouldFilter={!egg}
       overlayClassName="fixed inset-0 z-[1500] bg-bg/70 backdrop-blur-sm"
@@ -96,9 +136,9 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
           value={query}
           onValueChange={setQuery}
           placeholder="Search pages and projects, or ask about Shivam's work…"
-          className="h-14 w-full bg-transparent font-mono text-sm text-text outline-none placeholder:text-text-tertiary"
+          className="h-14 w-full bg-transparent font-body text-[15px] text-text outline-none placeholder:text-text-tertiary"
         />
-        <kbd className="hidden rounded border border-border px-1.5 py-0.5 font-mono text-[10px] text-text-tertiary sm:block">
+        <kbd className="hidden rounded border border-border px-1.5 py-0.5 font-mono text-xs text-text-tertiary sm:block">
           ESC
         </kbd>
       </div>
@@ -173,7 +213,7 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
                 >
                   <FileText className="h-4 w-4 text-text-tertiary" aria-hidden="true" />
                   <span className="flex-1 truncate">{p.title}</span>
-                  <span className="hidden font-mono text-[11px] text-text-tertiary sm:block">
+                  <span className="hidden font-mono text-xs text-text-tertiary sm:block">
                     {p.role}
                   </span>
                 </Command.Item>
@@ -222,7 +262,7 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
               >
                 <Copy className="h-4 w-4 text-text-tertiary" aria-hidden="true" /> Copy email
                 {toast && (
-                  <span className="ml-auto font-mono text-[11px] text-accent-text">{toast}</span>
+                  <span className="ml-auto font-mono text-xs text-accent-text">{toast}</span>
                 )}
               </Command.Item>
               <Command.Item
@@ -235,7 +275,7 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
               </Command.Item>
               <Command.Item
                 value="say hi intro poster wave"
-                onSelect={run(() => window.dispatchEvent(new Event(OPEN_POSTER_EVENT)))}
+                onSelect={run(() => window.dispatchEvent(new Event(OPEN_POSTER_EVENT)), false)}
                 className={itemClass}
               >
                 <Hand className="h-4 w-4 text-text-tertiary" aria-hidden="true" /> Say hi (open the
@@ -245,7 +285,7 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
           </>
         )}
       </Command.List>
-      <div className="flex items-center justify-between border-t border-border px-4 py-2 font-mono text-[11px] text-text-tertiary">
+      <div className="flex items-center justify-between border-t border-border px-4 py-2 font-mono text-xs text-text-tertiary">
         <span>↑↓ navigate · ↵ open</span>
         <span className="hidden sm:inline">psst: try “sudo hire shivam”</span>
       </div>

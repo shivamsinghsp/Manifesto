@@ -26,7 +26,7 @@ export function Header() {
     <header className="sticky top-0 z-[900] flex h-[var(--header-h)] items-center px-[var(--gutter)]">
       <div
         className={cn(
-          "mx-auto flex h-[52px] w-full max-w-[1100px] items-center justify-between gap-2 rounded-full border pl-4 pr-1.5 backdrop-blur-md transition-[background-color,border-color,box-shadow] duration-300 md:h-14 md:pl-5",
+          "mx-auto flex h-[52px] w-full max-w-[1160px] items-center justify-between gap-2 rounded-full border pl-4 pr-1.5 backdrop-blur-md transition-[background-color,border-color,box-shadow] duration-300 md:h-14 md:pl-5",
           scrolled
             ? "border-border bg-header shadow-md"
             : "border-border shadow-none [background-color:color-mix(in_srgb,var(--color-header)_55%,transparent)]"
@@ -34,7 +34,7 @@ export function Header() {
       >
         <NextLink
           href="/"
-          className="group flex min-h-[44px] items-center gap-2 font-display text-lg tracking-tight text-text transition-colors hover:text-accent-text"
+          className="group flex min-h-[44px] items-center gap-2.5 font-display text-sm font-semibold tracking-[0.06em] text-text transition-colors hover:text-accent-text"
           aria-label={`${site.name} — home`}
         >
           <span aria-hidden="true" className="relative inline-flex h-2 w-2">
@@ -54,13 +54,15 @@ export function Header() {
                     href={link.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "inline-flex min-h-[40px] items-center rounded-full px-3 font-mono text-xs uppercase tracking-wider transition-colors duration-200",
+                      "inline-flex min-h-[40px] items-center rounded-full px-3.5 font-body text-[13px] font-medium transition-colors duration-200",
                       active
                         ? "bg-accent/10 text-accent-text"
                         : "text-text-secondary hover:bg-chip hover:text-text"
                     )}
                   >
-                    <span className="mr-1.5 text-text-tertiary">{link.index}.</span>
+                    <span className="mr-1.5 font-mono text-[11px] text-text-tertiary">
+                      {link.index}.
+                    </span>
                     {link.label}
                   </NextLink>
                 </li>

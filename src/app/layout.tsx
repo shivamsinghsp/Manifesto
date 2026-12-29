@@ -14,32 +14,24 @@ import { SITE_URL, site } from "@/content/site"
 import { skillGroups } from "@/content/skills"
 import { education } from "@/content/career"
 
-// Two families: Instrument Serif (display) + Geist (UI/body, with its mono cut for metadata).
-// Self-hosted from npm so builds never depend on reaching Google Fonts.
-const instrument = localFont({
+// Two families: Geist (variable display + UI/body, with true italic) + Geist Mono (metadata/code).
+// Self-hosted from npm so builds never depend on reaching Google Fonts or external CDNs.
+const geistSans = localFont({
   src: [
     {
-      path: "../../node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2",
+      path: "../../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2",
       style: "normal",
-      weight: "400",
+      weight: "100 900",
     },
     {
-      path: "../../node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2",
+      path: "../../node_modules/@fontsource-variable/geist/files/geist-latin-wght-italic.woff2",
       style: "italic",
-      weight: "400",
+      weight: "100 900",
     },
   ],
-  variable: "--font-instrument",
-  display: "swap",
-  fallback: ["Times New Roman", "serif"],
-})
-// Latin-subset variable files (~29 KB / ~23 KB). Not preloaded: the display face is the LCP text.
-const geistSans = localFont({
-  src: "../../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2",
-  weight: "100 900",
   variable: "--font-geist-sans",
   display: "swap",
-  preload: false,
+  preload: true,
   fallback: ["system-ui", "-apple-system", "Segoe UI", "sans-serif"],
 })
 const geistMono = localFont({
@@ -122,11 +114,7 @@ function JsonLd() {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={`${instrument.variable} ${geistSans.variable} ${geistMono.variable}`}
-    >
+    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable}`}>
       <body suppressHydrationWarning>
         <ThemeProvider>
           <Script id="motion-boot" strategy="beforeInteractive">

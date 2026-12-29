@@ -21,7 +21,7 @@ export function LabFrame({
         <span className="font-mono text-xs text-text-secondary">{file}</span>
       </div>
       <div className="p-4 sm:p-6">{children}</div>
-      <p className="border-t border-border bg-chip px-4 py-2.5 font-mono text-[11px] leading-relaxed text-text-tertiary sm:px-6">
+      <p className="border-t border-border bg-chip px-4 py-2.5 font-mono text-xs leading-relaxed text-text-tertiary sm:px-6">
         {note}
       </p>
     </div>

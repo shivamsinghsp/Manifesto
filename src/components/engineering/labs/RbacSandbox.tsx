@@ -44,7 +44,10 @@ export function RbacSandbox() {
             onClick={() => setRole(r)}
             className={chipBtn}
           >
-            {r.name} <span className="text-text-tertiary">{r.level}</span>
+            {r.name}{" "}
+            <span className={role.name === r.name ? "text-accent-text" : "text-text-secondary"}>
+              {r.level}
+            </span>
           </button>
         ))}
       </div>
@@ -73,7 +76,12 @@ export function RbacSandbox() {
                 {a.label}
                 <span className="sr-only">{ok ? "(allowed)" : "(denied)"}</span>
               </span>
-              <code className="font-mono text-[11px] text-text-tertiary">
+              <code
+                className={cn(
+                  "font-mono text-xs",
+                  ok ? "text-text-secondary" : "text-text-tertiary"
+                )}
+              >
                 {role.level} ≥ {a.required}
               </code>
             </li>

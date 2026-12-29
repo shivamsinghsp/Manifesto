@@ -26,7 +26,7 @@ export function Challenges({ content }: { content: string }) {
             key={i}
             className="grid grid-cols-[auto_1fr] gap-x-5 rounded-xl border border-border bg-surface/60 p-5 md:p-7"
           >
-            <span className="font-mono text-sm text-accent-hover">{index}</span>
+            <span className="font-mono text-sm font-medium text-accent-text">{index}</span>
             <div>
               <h3 className="text-subheading text-text">{title}</h3>
               {problem.map((p, k) => (
@@ -39,7 +39,7 @@ export function Challenges({ content }: { content: string }) {
                   key={k}
                   className="text-body-large mt-4 flex gap-3 border-t border-border pt-4 text-text"
                 >
-                  <span aria-hidden="true" className="font-mono text-accent-hover">
+                  <span aria-hidden="true" className="font-mono text-accent-text">
                     →
                   </span>
                   <span>

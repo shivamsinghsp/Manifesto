@@ -54,7 +54,7 @@ export function QaStateMachine() {
             <span
               aria-current={s === state ? "step" : undefined}
               className={cn(
-                "rounded-full border px-2.5 py-1 font-mono text-[11px]",
+                "rounded-full border px-2.5 py-1 font-mono text-xs",
                 s === state
                   ? "border-accent bg-accent/10 text-accent-text"
                   : "border-border text-text-tertiary"
@@ -72,7 +72,7 @@ export function QaStateMachine() {
       </ol>
       <div className="grid gap-4 md:grid-cols-2">
         <div>
-          <p className="mb-2 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+          <p className="mb-2 font-mono text-xs uppercase tracking-wider text-text-tertiary">
             Act as
           </p>
           <div role="radiogroup" aria-label="Acting role" className="mb-4 flex flex-wrap gap-2">
@@ -90,7 +90,7 @@ export function QaStateMachine() {
               </button>
             ))}
           </div>
-          <p className="mb-2 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+          <p className="mb-2 font-mono text-xs uppercase tracking-wider text-text-tertiary">
             Try a transition
           </p>
           <div className="grid gap-2">
@@ -117,7 +117,7 @@ export function QaStateMachine() {
           </div>
         </div>
         <div>
-          <p className="mb-2 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+          <p className="mb-2 font-mono text-xs uppercase tracking-wider text-text-tertiary">
             Test log
           </p>
           <ul

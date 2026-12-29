@@ -203,7 +203,7 @@ export function GeofencingLab() {
             </span>
             <span
               className={cn(
-                "font-mono text-[11px] font-medium uppercase tracking-widest",
+                "font-mono text-xs font-medium uppercase tracking-widest",
                 status === "in_range" && "text-accent-text",
                 status === "near_edge" && "text-warning",
                 status === "outside" && "text-error"
@@ -278,11 +278,11 @@ export function GeofencingLab() {
 
           {/* Instructions Banner */}
           <div className="pointer-events-none absolute left-4 right-4 top-3 z-20 flex items-center justify-between">
-            <span className="flex items-center gap-1.5 rounded border border-border bg-surface/90 px-2 py-0.5 font-mono text-[10px] text-text-tertiary backdrop-blur-md">
+            <span className="flex items-center gap-1.5 rounded border border-border bg-surface/90 px-2 py-0.5 font-mono text-xs text-text-tertiary backdrop-blur-md">
               <Crosshair className="h-3 w-3 text-accent-text" />
               <span>Click or drag to move marker</span>
             </span>
-            <span className="hidden font-mono text-[9px] text-text-tertiary sm:inline-block">
+            <span className="hidden font-mono text-xs text-text-tertiary sm:inline-block">
               Kanpur (26.4499°N, 80.3319°E)
             </span>
           </div>
@@ -558,14 +558,14 @@ export function GeofencingLab() {
             className="z-20 mt-3 flex w-full flex-wrap items-center justify-center gap-1.5"
             onPointerDown={(e) => e.stopPropagation()}
           >
-            <span className="mr-1 font-mono text-[10px] uppercase tracking-widest text-text-tertiary">
+            <span className="mr-1 font-mono text-xs uppercase tracking-widest text-text-tertiary">
               Presets:
             </span>
             <button
               type="button"
               onClick={() => handlePresetByType("center")}
               className={cn(
-                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[40px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-xs transition-all",
                 distance < 10
                   ? "border-text-tertiary bg-text/20 font-medium text-text"
                   : "border-border bg-chip text-text-secondary hover:bg-text/10 hover:text-text"
@@ -578,7 +578,7 @@ export function GeofencingLab() {
               type="button"
               onClick={() => handlePresetByType("in_range")}
               className={cn(
-                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[40px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-xs transition-all",
                 status === "in_range" && distance >= 10
                   ? "border-accent bg-accent/20 font-medium text-accent-text"
                   : "border-accent/20 bg-accent/5 text-accent-text/90 hover:bg-accent/15"
@@ -591,7 +591,7 @@ export function GeofencingLab() {
               type="button"
               onClick={() => handlePresetByType("near_edge")}
               className={cn(
-                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[40px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-xs transition-all",
                 status === "near_edge"
                   ? "border-warning bg-warning/20 font-medium text-warning"
                   : "border-warning/20 bg-warning/5 text-warning/90 hover:bg-warning/15"
@@ -604,7 +604,7 @@ export function GeofencingLab() {
               type="button"
               onClick={() => handlePresetByType("outside")}
               className={cn(
-                "inline-flex min-h-[36px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-[10px] transition-all",
+                "inline-flex min-h-[40px] items-center gap-1.5 rounded border px-2.5 py-1 font-mono text-xs transition-all",
                 status === "outside"
                   ? "border-error bg-error/20 font-medium text-error"
                   : "border-error/20 bg-error/5 text-error/90 hover:bg-error/15"
@@ -620,7 +620,7 @@ export function GeofencingLab() {
         <div className="flex flex-col bg-[var(--dg-surface)] lg:col-span-5">
           {/* Status Verdict Header */}
           <div className="border-b border-border-muted bg-chip p-5 md:p-6">
-            <span className="mb-2 block font-mono text-[10px] uppercase tracking-widest text-text-tertiary">
+            <span className="mb-2 block font-mono text-xs uppercase tracking-widest text-text-tertiary">
               VALIDATION RESULT
             </span>
 
@@ -653,7 +653,7 @@ export function GeofencingLab() {
                   {status === "near_edge" && "NEAR GEOFENCE EDGE (CAUTION)"}
                   {status === "outside" && "OUTSIDE GEOFENCE RANGE"}
                 </div>
-                <div className="mt-0.5 text-[11px] opacity-80">
+                <div className="mt-0.5 text-xs opacity-80">
                   {status === "in_range" &&
                     `Attendance authorized (Margin: ${marginInside}m inside)`}
                   {status === "near_edge" &&
@@ -666,24 +666,24 @@ export function GeofencingLab() {
             {/* Telemetry Stats Grid */}
             <div className="mt-3 grid grid-cols-2 gap-2.5">
               <div className="rounded-xl border border-border-muted bg-chip p-3">
-                <span className="mb-0.5 block font-mono text-[9px] text-text-tertiary">
+                <span className="mb-0.5 block font-mono text-xs text-text-tertiary">
                   CALCULATED DISTANCE
                 </span>
                 <div className="font-display text-xl font-semibold text-text">
                   {distance}
-                  <span className="ml-1 font-mono text-[11px] font-normal text-text-tertiary">
+                  <span className="ml-1 font-mono text-xs font-normal text-text-tertiary">
                     meters
                   </span>
                 </div>
               </div>
 
               <div className="rounded-xl border border-border-muted bg-chip p-3">
-                <span className="mb-0.5 block font-mono text-[9px] text-text-tertiary">
+                <span className="mb-0.5 block font-mono text-xs text-text-tertiary">
                   THRESHOLD LIMIT
                 </span>
                 <div className="font-display text-xl font-semibold text-text">
                   {radiusMeters}
-                  <span className="ml-1 font-mono text-[11px] font-normal text-text-tertiary">
+                  <span className="ml-1 font-mono text-xs font-normal text-text-tertiary">
                     meters
                   </span>
                 </div>
@@ -692,7 +692,7 @@ export function GeofencingLab() {
 
             {/* Perimeter Proximity Progress Bar */}
             <div className="mt-2.5 rounded-xl border border-border-muted bg-chip p-2.5">
-              <div className="mb-1 flex justify-between font-mono text-[10px] text-text-tertiary">
+              <div className="mb-1 flex justify-between font-mono text-xs text-text-tertiary">
                 <span>PERIMETER PROXIMITY</span>
                 <span
                   className={cn(
@@ -720,14 +720,14 @@ export function GeofencingLab() {
 
             {/* Live GPS Readout */}
             <div className="mt-2.5 rounded-xl border border-border-muted bg-chip p-2.5 font-mono text-xs">
-              <div className="mb-1 flex justify-between text-[9px] text-text-tertiary">
+              <div className="mb-1 flex justify-between text-xs text-text-tertiary">
                 <span>SIMULATED GPS BEACON</span>
                 <span className="text-accent-text">±0.1m precision</span>
               </div>
-              <div className="text-[11px] text-text">
+              <div className="text-xs text-text">
                 LAT: <span className="font-semibold text-text">{userCoords.lat.toFixed(5)}° N</span>
               </div>
-              <div className="text-[11px] text-text">
+              <div className="text-xs text-text">
                 LON: <span className="font-semibold text-text">{userCoords.lon.toFixed(5)}° E</span>
               </div>
             </div>
@@ -756,7 +756,7 @@ export function GeofencingLab() {
                 aria-label="Adjust geofence radius"
               />
 
-              <div className="mt-1.5 flex justify-between font-mono text-[9px] text-text-tertiary">
+              <div className="mt-1.5 flex justify-between font-mono text-xs text-text-tertiary">
                 <span>50m (Strict)</span>
                 <span>200m</span>
                 <span>400m (Campus)</span>
@@ -769,7 +769,7 @@ export function GeofencingLab() {
                     key={preset}
                     onClick={() => setRadiusMeters(preset)}
                     className={cn(
-                      "rounded border py-1 font-mono text-[10px] transition-colors",
+                      "min-h-[40px] rounded border py-1 font-mono text-xs transition-colors",
                       radiusMeters === preset
                         ? "border-accent bg-accent/20 text-accent-text"
                         : "border-border bg-chip text-text-tertiary hover:text-text"
@@ -787,7 +787,7 @@ export function GeofencingLab() {
                 <Info className="h-3.5 w-3.5" />
                 <span>Production Security Context</span>
               </div>
-              <p className="text-[11px] leading-relaxed text-text-tertiary">
+              <p className="text-xs leading-relaxed text-text-tertiary">
                 In Shynr HRMS, client-submitted coordinates are validated on the backend against
                 authorized office locations using the Haversine formula to confirm mathematical
                 proximity. However, distance calculation alone does not prove device authenticity;

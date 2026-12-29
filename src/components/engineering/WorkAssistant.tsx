@@ -50,7 +50,7 @@ export function WorkAssistant() {
             Ask Shivam&apos;s work
           </h3>
         </div>
-        <p className="text-sm text-text-secondary">
+        <p className="text-body-small text-text-secondary">
           Ask a question about projects, technologies or roles. Answers come only from the verified
           portfolio data on this site.
         </p>
@@ -63,13 +63,13 @@ export function WorkAssistant() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Ask about projects, technologies, or architecture..."
-          className="min-h-[52px] w-full rounded-xl border border-border bg-chip px-4 py-3.5 pr-28 font-mono text-sm text-text transition-all placeholder:text-text-tertiary focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+          className="min-h-[52px] w-full rounded-xl border border-border bg-chip px-4 py-3.5 pr-28 font-body text-[15px] text-text transition-all placeholder:text-text-tertiary focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           aria-label="Ask about Shivam's work"
         />
         <button
           type="submit"
           disabled={!query.trim()}
-          className="absolute bottom-1.5 right-1.5 top-1.5 min-h-[40px] rounded-lg bg-cta-bg px-4 font-mono text-xs font-medium uppercase tracking-wider text-cta-text shadow-sm transition-colors hover:bg-cta-hover focus-visible:outline-accent-text active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-55"
+          className="absolute bottom-1.5 right-1.5 top-1.5 min-h-[40px] rounded-lg bg-cta-bg px-4 font-body text-xs font-semibold uppercase tracking-[0.06em] text-cta-text shadow-sm transition-colors hover:bg-cta-hover focus-visible:outline-accent-text active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-55"
         >
           SEARCH
         </button>
@@ -78,7 +78,7 @@ export function WorkAssistant() {
       <div aria-live="polite">
         {!hasSearched ? (
           <div>
-            <span className="mb-2.5 block font-mono text-[10px] uppercase tracking-wider text-text-tertiary">
+            <span className="mb-2.5 block font-mono text-xs uppercase tracking-[0.08em] text-text-tertiary">
               Suggested Queries:
             </span>
             <div className="flex flex-wrap gap-2">
@@ -87,7 +87,7 @@ export function WorkAssistant() {
                   key={i}
                   type="button"
                   onClick={() => handleSuggestionClick(suggestion)}
-                  className="inline-flex min-h-[40px] items-center rounded-full border border-border bg-chip px-3.5 py-2 text-left font-mono text-xs text-text-secondary transition-all hover:border-accent hover:bg-accent/10 hover:text-accent-text active:scale-[0.98]"
+                  className="inline-flex min-h-[40px] items-center rounded-full border border-border bg-chip px-3.5 py-2 text-left font-body text-[13px] font-medium text-text-secondary transition-all hover:border-accent hover:bg-accent/10 hover:text-accent-text active:scale-[0.98]"
                 >
                   {suggestion}
                 </button>
@@ -119,12 +119,12 @@ export function WorkAssistant() {
                     key={i}
                     className="rounded-xl border border-l-4 border-border border-l-accent bg-chip p-5 shadow-lg"
                   >
-                    <p className="mb-4 text-sm leading-relaxed text-text">{result.answer}</p>
+                    <p className="mb-4 text-[15px] leading-relaxed text-text">{result.answer}</p>
 
                     {result.projectSlug && (
                       <div className="flex flex-col justify-between gap-3 border-t border-border pt-3.5 sm:flex-row sm:items-center">
                         <div className="flex flex-col">
-                          <span className="font-mono text-[10px] uppercase text-text-tertiary">
+                          <span className="font-mono text-xs uppercase text-text-tertiary">
                             VERIFIED IN
                           </span>
                           <span className="font-mono text-xs text-accent-text">
@@ -157,7 +157,7 @@ export function WorkAssistant() {
                     CORE TECH STACK CONTEXT
                   </span>
                 </div>
-                <p className="mb-4 text-sm leading-relaxed text-text-secondary">
+                <p className="mb-4 text-[15px] leading-relaxed text-text-secondary">
                   No direct case study match found for &ldquo;
                   <span className="font-mono text-accent-text">{query}</span>&rdquo;. Shivam&apos;s
                   verified production stack is heavily specialized in{" "}
@@ -166,7 +166,7 @@ export function WorkAssistant() {
                   </strong>{" "}
                   for full-stack engineering and enterprise platforms.
                 </p>
-                <p className="mb-3 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+                <p className="mb-3 font-mono text-xs uppercase tracking-[0.08em] text-text-tertiary">
                   EXPLORE VERIFIED TOPICS:
                 </p>
                 <div className="flex flex-wrap gap-2">

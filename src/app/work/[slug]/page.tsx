@@ -67,7 +67,7 @@ function Screenshot({ image, small = false }: { image: ProjectImage; small?: boo
         </div>
       </div>
       {image.caption && (
-        <figcaption className="text-mono-label mt-3 text-right text-text-tertiary">
+        <figcaption className="mt-3 text-right font-mono text-xs leading-relaxed text-text-tertiary">
           {image.caption}
         </figcaption>
       )}
@@ -142,7 +142,7 @@ function SectionBody({ section }: { section: CaseStudySection }) {
             width={section.diagram.width}
             height={section.diagram.height}
           />
-          <figcaption className="text-mono-label mt-3 text-right text-text-tertiary">
+          <figcaption className="mt-3 text-right font-mono text-xs leading-relaxed text-text-tertiary">
             {section.diagram.caption}
           </figcaption>
         </figure>
@@ -171,17 +171,17 @@ function Block({
     <section
       id={id}
       aria-labelledby={`${id}-h`}
-      className={`section-y scroll-mt-32 border-b border-border ${alt ? "bg-surface/60" : ""}`}
+      className={`section-y scroll-mt-[calc(var(--header-h)+2.5rem)] border-b border-border ${alt ? "bg-surface/60" : ""}`}
     >
       <div className="grid-container gap-y-8">
         <div className="col-span-full md:col-span-3">
-          <div className="border-b border-border pb-3 md:sticky md:top-32 md:border-b-0 md:border-t md:pt-4">
+          <div className="border-b border-border pb-3 md:sticky md:top-[calc(var(--header-h)+2.5rem)] md:border-b-0 md:border-t md:pt-4">
             <h2
               id={`${id}-h`}
               tabIndex={-1}
               className="text-mono-label text-text-tertiary outline-none"
             >
-              <span className="text-accent-hover">{index}.</span> {title}
+              <span className="text-accent-text">{index}.</span> {title}
             </h2>
           </div>
         </div>
@@ -222,20 +222,20 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
     <article id="case-study" className="pb-8">
       <ReadingProgress targetId="case-study" />
 
-      <header className="bg-blueprint border-b border-border pb-12 pt-12 md:pb-16 md:pt-16">
+      <header className="bg-blueprint border-b border-border py-10 md:py-16">
         <div className="grid-container">
-          <div className="col-span-full mb-8">
+          <div className="col-span-full mb-6">
             <NextLink
               href="/work"
-              className="inline-flex min-h-[44px] items-center gap-2 font-mono text-xs text-text-secondary transition-colors hover:text-accent-hover"
+              className="inline-flex min-h-[44px] items-center gap-2 font-body text-sm font-medium text-text-secondary transition-colors hover:text-accent-text"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" /> All selected work
             </NextLink>
           </div>
-          <div className="col-span-full mb-12 lg:col-span-9">
-            <p className="text-mono-label animate-reveal-up mb-5 text-text-tertiary">{`CASE STUDY · ${project.category}`}</p>
-            <h1 className="text-display mb-6">{project.title}</h1>
-            <p className="text-body-large max-w-3xl text-text-secondary">
+          <div className="col-span-full mb-10 lg:col-span-9">
+            <p className="text-mono-label animate-reveal-up mb-4 text-text-tertiary">{`CASE STUDY · ${project.category}`}</p>
+            <h1 className="text-display mb-5">{project.title}</h1>
+            <p className="text-body-large max-w-[64ch] text-text-secondary">
               {project.shortDescription}
             </p>
           </div>
@@ -258,7 +258,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
                   {project.tags.map((t) => (
                     <li
                       key={t}
-                      className="text-mono-label rounded border border-border bg-surface px-2 py-1 normal-case tracking-normal text-text"
+                      className="rounded-full border border-border bg-chip px-2.5 py-1 font-mono text-xs text-chip-text"
                     >
                       {t}
                     </li>
@@ -286,7 +286,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
                 link.private ? (
                   <span
                     key={link.url}
-                    className="text-mono-label inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-dashed border-border px-4 text-text-secondary"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-dashed border-border px-4 font-body text-sm font-medium text-text-secondary"
                     title="This repository is private"
                   >
                     {link.label}: private repo, available on request
@@ -297,7 +297,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-mono-label inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-border px-4 text-text transition-colors hover:border-accent hover:text-accent-text"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-border px-4 font-body text-sm font-medium text-text transition-colors hover:border-accent hover:text-accent-text"
                   >
                     {link.label}
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -355,7 +355,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
               <span className="text-mono-label inline-flex items-center gap-2 text-text-tertiary">
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Previous
               </span>
-              <span className="text-subheading text-text group-hover:text-accent-hover">
+              <span className="text-subheading text-text group-hover:text-accent-text">
                 {prev.title}
               </span>
             </NextLink>
@@ -366,7 +366,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
               <span className="text-mono-label inline-flex items-center gap-2 text-text-tertiary">
                 Next <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </span>
-              <span className="text-subheading text-text group-hover:text-accent-hover">
+              <span className="text-subheading text-text group-hover:text-accent-text">
                 {next.title}
               </span>
             </NextLink>
@@ -374,7 +374,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
           <div className="col-span-full mt-6 flex justify-center">
             <NextLink
               href="/playground"
-              className="inline-flex min-h-[44px] items-center gap-2 font-mono text-sm text-text-secondary hover:text-accent-hover"
+              className="inline-flex min-h-[44px] items-center gap-2 font-body text-sm font-medium text-text-secondary hover:text-accent-text"
             >
               Explore the Engineering Playground{" "}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

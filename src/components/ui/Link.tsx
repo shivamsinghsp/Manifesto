@@ -17,7 +17,7 @@ export function CtaLink({
     <NextLink
       href={href}
       className={cn(
-        "text-label group inline-flex min-h-[44px] items-center gap-2 text-accent transition-colors duration-200 hover:text-accent-hover",
+        "text-label group inline-flex min-h-[44px] items-center gap-1.5 text-accent-text transition-colors duration-200 hover:text-accent",
         className
       )}
     >

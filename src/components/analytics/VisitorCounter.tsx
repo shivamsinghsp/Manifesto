@@ -13,6 +13,7 @@ export function VisitorCounter() {
   if (loading) {
     return (
       <div
+        role="status"
         aria-busy="true"
         aria-label="Loading site telemetry"
         className="rounded-2xl border border-border bg-surface p-6 md:p-8"
@@ -43,7 +44,7 @@ export function VisitorCounter() {
             <span aria-hidden="true" className="h-2 w-2 rounded-full bg-success" />
             Vercel Web Analytics · {period.label}
           </p>
-          <p className="font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+          <p className="font-mono text-xs uppercase tracking-[0.06em] text-text-tertiary">
             Updated {updatedLabel}
             {result.cached ? " · cached" : ""}
           </p>
@@ -55,7 +56,7 @@ export function VisitorCounter() {
               <Users className="h-3.5 w-3.5 text-accent-text" aria-hidden="true" />
               Unique visitors
             </p>
-            <p className="font-display text-4xl tracking-tight text-text tabular-nums">
+            <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-text tabular-nums">
               {formatMetricCount(visitors)}
             </p>
           </div>
@@ -65,7 +66,7 @@ export function VisitorCounter() {
               <Eye className="h-3.5 w-3.5 text-accent-text" aria-hidden="true" />
               Page views
             </p>
-            <p className="font-display text-4xl tracking-tight text-text tabular-nums">
+            <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-text tabular-nums">
               {formatMetricCount(pageviews)}
             </p>
           </div>
@@ -90,7 +91,7 @@ export function VisitorCounter() {
               : result?.error || "Unable to load live Vercel Web Analytics metrics right now."}
           </p>
         </div>
-        <span className="inline-flex items-center rounded-full border border-border bg-chip px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-text-tertiary">
+        <span className="inline-flex items-center rounded-full border border-border bg-chip px-3 py-1 font-mono text-xs uppercase tracking-[0.06em] text-text-tertiary">
           30d window
         </span>
       </div>

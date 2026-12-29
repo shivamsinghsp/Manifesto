@@ -18,11 +18,11 @@ export const metadata = pageMetadata({
 export default function PlaygroundPage() {
   return (
     <article className="pb-16">
-      <header className="bg-blueprint border-b border-border py-16 md:py-24">
+      <header className="bg-blueprint border-b border-border py-14 md:py-20">
         <div className="container-x">
-          <p className="text-mono-label mb-6 text-text-tertiary">{"ENGINEERING_PLAYGROUND"}</p>
-          <h1 className="text-display mb-8">Interactive models</h1>
-          <p className="text-body-large max-w-3xl text-text-secondary">
+          <p className="text-mono-label mb-5 text-text-tertiary">{"ENGINEERING_PLAYGROUND"}</p>
+          <h1 className="text-display mb-6">Interactive models</h1>
+          <p className="text-body-large max-w-[62ch] text-text-secondary">
             These are not production systems. They are lightweight interactive models demonstrating
             the concepts, algorithms, and logic behind systems I have actually built.
           </p>
@@ -34,7 +34,7 @@ export default function PlaygroundPage() {
           <div className="mb-10">
             <div className="mb-3 flex flex-wrap items-center gap-3">
               <p className="text-mono-label text-text-tertiary">{"MODEL_01"}</p>
-              <span className="rounded border border-accent/30 bg-accent/5 px-2 py-0.5 font-mono text-[11px] uppercase tracking-widest text-accent-hover">
+              <span className="rounded border border-accent/30 bg-accent/5 px-2.5 py-0.5 font-mono text-xs uppercase tracking-[0.06em] text-accent-text">
                 Interactive model
               </span>
             </div>
@@ -56,7 +56,7 @@ export default function PlaygroundPage() {
           <div className="mb-8">
             <div className="mb-3 flex flex-wrap items-center gap-3">
               <p className="text-mono-label text-text-tertiary">{"MODEL_02"}</p>
-              <span className="rounded border border-accent/30 bg-accent/5 px-2 py-0.5 font-mono text-[11px] uppercase tracking-widest text-accent-text">
+              <span className="rounded border border-accent/30 bg-accent/5 px-2.5 py-0.5 font-mono text-xs uppercase tracking-[0.06em] text-accent-text">
                 Interactive model
               </span>
             </div>
@@ -77,7 +77,7 @@ export default function PlaygroundPage() {
           <div className="mb-8">
             <div className="mb-3 flex flex-wrap items-center gap-3">
               <p className="text-mono-label text-text-tertiary">{"MODEL_03"}</p>
-              <span className="rounded border border-accent/30 bg-accent/5 px-2 py-0.5 font-mono text-[11px] uppercase tracking-widest text-accent-text">
+              <span className="rounded border border-accent/30 bg-accent/5 px-2.5 py-0.5 font-mono text-xs uppercase tracking-[0.06em] text-accent-text">
                 Interactive model
               </span>
             </div>
@@ -98,7 +98,7 @@ export default function PlaygroundPage() {
           <div className="mb-8">
             <div className="mb-3 flex flex-wrap items-center gap-3">
               <p className="text-mono-label text-text-tertiary">{"MODEL_04"}</p>
-              <span className="rounded border border-accent/30 bg-accent/5 px-2 py-0.5 font-mono text-[11px] uppercase tracking-widest text-accent-text">
+              <span className="rounded border border-accent/30 bg-accent/5 px-2.5 py-0.5 font-mono text-xs uppercase tracking-[0.06em] text-accent-text">
                 Interactive model
               </span>
             </div>
@@ -119,7 +119,7 @@ export default function PlaygroundPage() {
           <div className="mb-8">
             <div className="mb-3 flex flex-wrap items-center gap-3">
               <p className="text-mono-label text-text-tertiary">{"MODEL_05"}</p>
-              <span className="rounded border border-accent/30 bg-accent/5 px-2 py-0.5 font-mono text-[11px] uppercase tracking-widest text-accent-text">
+              <span className="rounded border border-accent/30 bg-accent/5 px-2.5 py-0.5 font-mono text-xs uppercase tracking-[0.06em] text-accent-text">
                 Interactive model
               </span>
             </div>
@@ -140,7 +140,7 @@ export default function PlaygroundPage() {
           <div className="mb-10">
             <div className="mb-3 flex flex-wrap items-center gap-3">
               <p className="text-mono-label text-text-tertiary">{"EXPERIMENT_06"}</p>
-              <span className="rounded border border-border bg-surface-alt px-2 py-0.5 font-mono text-[11px] uppercase tracking-widest text-text-secondary">
+              <span className="rounded border border-border bg-surface-alt px-2.5 py-0.5 font-mono text-xs uppercase tracking-[0.06em] text-text-secondary">
                 Experiment
               </span>
             </div>
@@ -152,20 +152,20 @@ export default function PlaygroundPage() {
           <div className="max-w-4xl rounded-2xl border border-border bg-surface/90 p-6 shadow-2xl md:p-8">
             <dl className="mb-6 flex flex-wrap gap-8 border-b border-border pb-6">
               <div>
-                <dt className="mb-1 font-mono text-[11px] uppercase text-text-tertiary">
+                <dt className="mb-1 font-mono text-xs uppercase text-text-tertiary">
                   Timeline
                 </dt>
                 <dd className="text-sm text-text">{periodLabel(hume.period)}</dd>
               </div>
               <div>
-                <dt className="mb-1 font-mono text-[11px] uppercase text-text-tertiary">Role</dt>
+                <dt className="mb-1 font-mono text-xs uppercase text-text-tertiary">Role</dt>
                 <dd className="text-sm text-text">{hume.role}</dd>
               </div>
               <div>
-                <dt className="mb-1 font-mono text-[11px] uppercase text-text-tertiary">
+                <dt className="mb-1 font-mono text-xs uppercase text-text-tertiary">
                   Protocol
                 </dt>
-                <dd className="font-mono text-sm text-accent-hover">WebSocket full-duplex</dd>
+                <dd className="font-mono text-sm text-accent-text">WebSocket full-duplex</dd>
               </div>
             </dl>
             <p className="text-body-large mb-6 max-w-2xl text-text-secondary">
@@ -184,33 +184,33 @@ export default function PlaygroundPage() {
               ))}
             </ul>
             <div className="relative overflow-hidden rounded-xl border border-border bg-chip p-6">
-              <h3 className="mb-4 flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-accent-hover">
-                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-accent-hover" />{" "}
+              <h3 className="mb-4 flex items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-accent-text">
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-accent-text" />{" "}
                 Streaming pipeline
               </h3>
               <ol className="space-y-2 font-mono text-xs leading-relaxed text-text-secondary">
                 <li>
-                  <span className="text-accent-hover">01.</span> Browser microphone audio capture
+                  <span className="text-accent-text">01.</span> Browser microphone audio capture
                   (PCM stream)
                 </li>
                 <li aria-hidden="true" className="pl-6 text-accent/70">
                   ↓ low-latency WebSocket transport
                 </li>
                 <li>
-                  <span className="text-accent-hover">02.</span> Hume AI EVI server pipeline
+                  <span className="text-accent-text">02.</span> Hume AI EVI server pipeline
                 </li>
                 <li aria-hidden="true" className="pl-6 text-accent/70">
                   ↓ bidirectional audio + prosody analysis
                 </li>
                 <li>
-                  <span className="text-accent-hover">03.</span> Live transcription + prosodic
+                  <span className="text-accent-text">03.</span> Live transcription + prosodic
                   emotion vector streaming
                 </li>
                 <li aria-hidden="true" className="pl-6 text-accent/70">
                   ↓ client state synthesis
                 </li>
                 <li>
-                  <span className="text-accent-hover">04.</span> Real-time UI visualizer &
+                  <span className="text-accent-text">04.</span> Real-time UI visualizer &
                   synthesized empathic speech
                 </li>
               </ol>
